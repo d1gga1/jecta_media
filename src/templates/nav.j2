@@ -1,0 +1,14 @@
+<header class="nav" id="nav">
+  <a class="logo" href="{{ home_url }}" aria-label="{{ t.nav.home_aria }}">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 29 9.5v13L16 30 3 22.5v-13z" fill="#4361ff"/><path d="M16 2 29 9.5 16 17 3 9.5z" fill="#93a3ff"/><path d="M19.5 11v8.2a3.6 3.6 0 0 1-7.2 0" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>
+    JECTA MEDIA
+  </a>
+  <nav class="links" aria-label="{{ t.nav.sections }}">
+    <a href="{{ ap }}#ruolo">{{ t.nav.about }}</a><a href="{{ ap }}#servizi">{{ t.nav.services }}</a><a href="{{ ap }}#metodo">{{ t.nav.method }}</a><a href="{{ ap }}#rete">{{ t.nav.network }}</a><a href="{{ ap }}#faq">{{ t.nav.faq }}</a>
+  </nav>
+  <details class="lang">
+    <summary aria-label="{{ t.nav.language }}"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg>{{ m.short }}</summary>
+    <ul>{% for l in langs %}<li><a href="{{ l.url }}" hreflang="{{ l.hreflang }}" lang="{{ l.hreflang }}"{% if l.code == L %} aria-current="page"{% endif %}>{{ l.name }}</a></li>{% endfor %}</ul>
+  </details>
+  <a class="btn pri mag" href="{{ ap }}#contatti"><span>{{ t.nav.quote }}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="{% if m.dir == 'rtl' %}M19 12H5M11 6l-6 6 6 6{% else %}M5 12h14M13 6l6 6-6 6{% endif %}"/></svg></a>
+</header>

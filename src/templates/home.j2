@@ -1,0 +1,153 @@
+{% include 'head.j2' %}
+<style>{{ css | safe }}</style>
+</head>
+<body>
+<div class="loader" id="loader"><div><b><span>JECTA</span><span id="lnum">000</span></b><i id="lbar"></i></div></div>
+<div class="cur" id="cur"></div><div class="cur2" id="cur2"></div>
+{% include 'nav.j2' %}
+<main id="top">
+<section class="scene" id="hero">
+ <div class="sticky">
+  <div class="stagewrap" id="stagewrap"><canvas id="stage" aria-label="{{ t.hero.canvas_aria }}"></canvas><div class="dims" id="dims"></div><div class="tags" id="tags"></div><div class="pn" id="pn"></div></div>
+  <div class="scrim"></div>
+  <div class="hero-copy" id="hcopy">
+    <h1 id="htitle">{{ t.hero.title }}</h1>
+    <p class="lead">{{ t.hero.lead }}</p>
+    <div class="cta"><a class="btn pri mag" href="#contatti">{{ t.hero.cta1 }}</a><a class="btn mag" href="#metodo">{{ t.hero.cta2 }}</a></div>
+  </div>
+  <div class="hint" id="hint"><i aria-hidden="true"></i>{{ t.hero.hint }}</div>
+  <div class="hud" id="hud"><div class="readout" id="readout" aria-live="polite">
+    <div class="top"><span>{{ t.hero.readout_top }}</span><strong id="pct">0%</strong></div>
+    <div class="phases" id="phases">{% for i in range(7) %}<i><b></b></i>{% endfor %}</div>
+    <div class="ph"><div><span id="phase">{{ t.three.phases[0] }}</span><small id="who">{{ t.three.who[0] }}</small></div><button id="replay" type="button">{{ t.hero.replay }}</button></div>
+  </div></div>
+  <div class="xp" id="xp">
+    <h2>{{ t.hero.xp_title }}</h2>
+    <p>{{ t.hero.xp_text }}</p>
+    <ul class="layers" id="layers">{% for l in t.hero.layers %}
+      <li><i></i><div><b>{{ l[0] }}</b><span>{{ l[1] }}</span></div></li>{% endfor %}
+    </ul>
+  </div>
+ </div>
+</section>
+
+<div class="marq" aria-hidden="true"><div class="mrow" id="m1"></div><div class="mrow rev" id="m2"></div></div>
+
+<section class="manifesto" id="manifesto" aria-label="{{ t.manifesto.aria }}">
+  <div class="wrap">
+    {% for x in t.manifesto.no %}<p class="ml no"><span>{{ x }}</span></p>
+    {% endfor %}{% for x in t.manifesto.yes %}<p class="ml yes">{{ x }}</p>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="band roles" id="ruolo">
+  <div class="wrap">
+    <div class="head">
+      <h2 data-r>{{ t.roles.title }}</h2>
+      <p class="lead" data-r>{{ t.roles.lead }}</p>
+    </div>
+    <div class="flow">
+      <article class="node" data-r><small>{{ t.roles.you_label }}</small><h3>{{ t.roles.you_title }}</h3><p>{{ t.roles.you_text }}</p></article>
+      <div class="pipe" aria-hidden="true"><i></i><i></i></div>
+      <article class="node core" data-r><small>Jecta Media</small><h3>{{ t.roles.us_title }}</h3><ul>{% for x in t.roles.us_list %}<li>{{ x }}</li>{% endfor %}</ul></article>
+      <div class="pipe" aria-hidden="true"><i></i><i></i></div>
+      <article class="node" data-r><small>{{ t.roles.partners_label }}</small><h3>{{ t.roles.partners_title }}</h3><ul>{% for x in t.roles.partners_list %}<li>{{ x }}</li>{% endfor %}</ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="servizi">
+  <div class="wrap">
+    <div class="head">
+      <h2 data-r>{{ t.services_sec.title }}</h2>
+      <p class="lead" data-r>{{ t.services_sec.lead }}</p>
+    </div>
+    <div class="grid" id="sgrid">{% for s in services %}
+      <article class="card" data-r><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">{{ s.icon | safe }}</svg><h3>{{ s.name }}</h3><p>{{ s.card }}</p><ul>{% for x in s.tags %}<li>{{ x }}</li>{% endfor %}</ul><a class="more" href="{{ s.url }}">{{ t.services_sec.more }}<span class="sr"> · {{ s.name }}</span></a></article>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band statement">
+  <div class="wrap"><p id="stmt">{{ stmt | safe }}</p></div>
+</section>
+
+<section id="metodo">
+  <div class="mhead"><div class="wrap">
+    <div><h2 data-r>{{ t.method.title }}</h2><p class="lead" data-r style="margin-top:18px">{{ t.method.lead }}</p></div>
+    <div class="pbar" aria-hidden="true"><i id="pbar"></i></div>
+  </div></div>
+  <div class="track" id="track">{% for s in t.method.steps %}
+    <article class="step"><div class="ic"><svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">{{ cfg.step_icons[loop.index0] | safe }}</svg></div><small>{{ s[0] }}</small><h3>{{ s[1] }}</h3><p>{{ s[2] }}</p></article>{% endfor %}
+  </div>
+</section>
+
+<section class="band" id="rete">
+  <div class="wrap net">
+    <div class="netfig" data-r><canvas id="net" aria-label="{{ t.network.canvas_aria }}"></canvas></div>
+    <div>
+      <h2 data-r>{{ t.network.title }}</h2>
+      <p class="lead" data-r style="margin-top:20px">{{ t.network.lead }}</p>
+      <ul class="pros" id="pros">{% for p in t.network.pros %}
+        <li data-r><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6"/></svg><div><b>{{ p[0] }}</b><span>{{ p[1] }}</span></div></li>{% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band types" id="stand">
+  <div class="wrap">
+    <div class="head">
+      <h2 data-r>{{ t.types.title }}</h2>
+      <p class="lead" data-r>{{ t.types.lead }}</p>
+    </div>
+    <div class="tgrid" id="tgrid">{% for it in t.types['items'] %}{% set n = loop.index %}
+      <article class="type" data-r data-closed="{{ cfg.type_closed[loop.index0] | join(',') }}"><div class="tsv"></div><div class="open"><h3>{{ it[0] }}</h3><span>{% if n == 1 %}{{ t.types.open1 }}{% else %}{{ t.types.openN | replace('{n}', n) }}{% endif %}</span></div><p>{{ it[1] }}</p></article>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap faq">
+    <div><h2 data-r>{{ t.faq.title }}</h2><p class="lead" data-r style="margin-top:18px">{{ t.faq.lead }}</p></div>
+    <div id="faqs">{% for f in t.faq['items'] %}
+      <details data-r{% if loop.first %} open{% endif %}><summary>{{ f[0] }}<i aria-hidden="true"></i></summary><p>{{ f[1] }}</p></details>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contatti">
+  <div class="wrap cgrid">
+    <div>
+      <h2 data-r>{{ t.contact.title }}</h2>
+      <p class="lead" data-r style="margin-top:22px">{{ t.contact.lead }}</p>
+      <div class="cinfo"><a href="mailto:{{ cfg.email }}">{{ cfg.email }}</a><a href="tel:{{ cfg.phone_e164 }}" dir="ltr">{{ cfg.phone }}</a><small>{{ t.contact.area }}</small></div>
+    </div>
+    <form id="form" novalidate>
+      <label>{{ t.contact.name }} *<input id="f-nome" name="nome" required autocomplete="name"></label>
+      <label>{{ t.contact.company }}<input id="f-az" name="azienda" autocomplete="organization"></label>
+      <label>{{ t.contact.email }} *<input id="f-mail" name="email" type="email" required autocomplete="email"></label>
+      <label>{{ t.contact.phone }}<input id="f-tel" name="telefono" type="tel" autocomplete="tel"></label>
+      <label>{{ t.contact.type }}<select id="f-tipo" name="tipo">{% for o in t.contact.types %}<option>{{ o }}</option>{% endfor %}</select></label>
+      <label>{{ t.contact.size }}<input id="f-mq" name="mq" inputmode="numeric" placeholder="{{ t.contact.size_ph }}"></label>
+      <label class="full">{{ t.contact.where }}<input id="f-dove" name="dove" placeholder="{{ t.contact.where_ph }}"></label>
+      <label class="full">{{ t.contact.msg }}<textarea id="f-msg" name="msg" placeholder="{{ t.contact.msg_ph }}"></textarea></label>
+      <button class="btn pri" type="submit">{{ t.contact.submit }}</button>
+      <span class="note" id="fnote">{{ t.contact.note }}</span>
+      <div class="sent" id="sent" role="status"><b>{{ t.contact.sent_title }}</b> {{ t.contact.sent_text | replace('{email}', cfg.email) }}<pre id="sum"></pre><button class="btn pri" type="button" id="copy">{{ t.contact['copy'] }}</button></div>
+    </form>
+  </div>
+</section>
+</main>
+{% include 'footer.j2' %}
+<script>window.I18N={{ i18n | safe }};</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+{% for e in ['geometries/RoundedBoxGeometry','lights/RectAreaLightUniformsLib','math/SimplexNoise','shaders/CopyShader','shaders/LuminosityHighPassShader','shaders/SSAOShader','shaders/BokehShader','shaders/FXAAShader','postprocessing/EffectComposer','postprocessing/RenderPass','postprocessing/ShaderPass','postprocessing/UnrealBloomPass','postprocessing/SSAOPass','postprocessing/BokehPass'] %}<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/{{ e }}.js"></script>
+{% endfor %}<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script>
+{{ js | safe }}
+</script>
+</body>
+</html>

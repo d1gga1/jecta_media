@@ -1,0 +1,614 @@
+{
+ "meta": {
+  "lang": "it",
+  "hreflang": "it",
+  "locale": "it_IT",
+  "dir": "ltr",
+  "name": "Italiano",
+  "short": "IT",
+  "dec": ",",
+  "title": "Jecta Media · Agenzia per fiere, stand ed eventi: troviamo i partner giusti",
+  "description": "Jecta Media è un'agenzia che organizza fiere, stand, eventi aziendali e mostre: sceglie i partner giusti (progettisti, allestitori, service) e li coordina per te. Un solo referente.",
+  "og_title": "Jecta Media · Troviamo i partner giusti per dare vita alle tue idee",
+  "og_description": "Agenzia di organizzazione di fiere, stand ed eventi. Non siamo allestitori: scegliamo e coordiniamo i professionisti migliori per il tuo progetto."
+ },
+ "nav": {
+  "about": "Chi siamo",
+  "services": "Servizi",
+  "method": "Metodo",
+  "network": "Rete",
+  "stands": "Stand",
+  "faq": "Domande",
+  "contact": "Contatti",
+  "quote": "Richiedi un preventivo",
+  "home_aria": "Jecta Media, home",
+  "sections": "Sezioni",
+  "language": "Lingua"
+ },
+ "hero": {
+  "title": "Troviamo i partner giusti per dare vita alle tue idee.",
+  "lead": "Non siamo allestitori. Siamo l'agenzia che ascolta il tuo progetto, sceglie i professionisti migliori per realizzarlo e li coordina dal primo schizzo al giorno dell'evento. Tu parli solo con noi.",
+  "cta1": "Raccontaci il tuo progetto",
+  "cta2": "Come lavoriamo",
+  "hint": "Scorri per scomporre lo stand",
+  "readout_top": "Il tuo progetto · stand 10 × 8 m",
+  "replay": "Rimonta lo stand",
+  "canvas_aria": "Animazione 3D: Jecta Media sceglie sei partner e coordina il montaggio di uno stand di 10 per 8 metri",
+  "xp_title": "Ogni strato, il suo specialista.",
+  "xp_text": "Uno stand è il lavoro di sei mestieri diversi. Nessuno lo facciamo noi: è il nostro mestiere sceglierli, coordinarli e garantirti il risultato.",
+  "layers": [
+   [
+    "Pedana",
+    "Falegnameria: pavimento in rovere, profili in alluminio, LED perimetrale"
+   ],
+   [
+    "Pareti e vetri",
+    "Allestitore: pareti, sala riunioni vetrata, magazzino"
+   ],
+   [
+    "Arredi",
+    "Noleggio arredi: reception, lounge, sala meeting, espositori"
+   ],
+   [
+    "Grafica e LED",
+    "Stampa e video: LED wall, lightbox curvo, totem, banner sospeso"
+   ],
+   [
+    "Struttura",
+    "Strutturista: americana quadra 29 cm su quattro torri"
+   ],
+   [
+    "Luci",
+    "Service luci: dieci proiettori, puntamento e collaudo"
+   ]
+  ]
+ },
+ "marquee": [
+  "Stand",
+  "Fiere",
+  "Eventi",
+  "Mostre",
+  "Showroom",
+  "Convention",
+  "Pop-up",
+  "Allestimenti"
+ ],
+ "manifesto": {
+  "aria": "Cosa siamo",
+  "no": [
+   "Non costruiamo stand.",
+   "Non noleggiamo sedie.",
+   "Non stampiamo grafiche."
+  ],
+  "yes": [
+   "Troviamo chi lo fa meglio",
+   "e lo facciamo lavorare per il tuo progetto."
+  ]
+ },
+ "roles": {
+  "title": "Siamo un'agenzia, non un laboratorio.",
+  "lead": "Non abbiamo falegnameria, magazzino o squadre di montaggio. Il nostro lavoro è organizzare: scegliere i professionisti giusti per ogni progetto, coordinarli e rispondere a te del risultato.",
+  "you_label": "Tu",
+  "you_title": "Ci dici cosa ti serve",
+  "you_text": "Fiera o evento, date, obiettivi e budget. Poi puoi pensare solo ai tuoi clienti.",
+  "us_title": "Organizziamo e coordiniamo",
+  "us_list": [
+   "Brief, idea e budget",
+   "Selezione dei partner giusti",
+   "Preventivi messi a confronto",
+   "Tempi, pratiche e controllo qualità",
+   "Un unico referente e un unico contratto"
+  ],
+  "partners_label": "I nostri partner",
+  "partners_title": "Realizzano",
+  "partners_list": [
+   "Progettisti e designer",
+   "Allestitori e falegnamerie",
+   "Stampa, LED, luci e audio",
+   "Arredi, hostess e logistica"
+  ]
+ },
+ "services_sec": {
+  "title": "Cosa organizziamo per te.",
+  "lead": "Per ogni progetto mettiamo insieme la squadra giusta di professionisti esterni e la dirigiamo dall'inizio alla fine. Tu non devi cercare, confrontare o inseguire nessuno.",
+  "more": "Scopri di più"
+ },
+ "statement": "Voi pensate ai vostri clienti. Noi organizziamo tutto il resto: [progetto], [fornitori], pratiche con l'ente fiera, [montaggio], luci, logistica e [smontaggio].",
+ "method": {
+  "title": "Come lavoriamo",
+  "lead": "Sei fasi, un solo referente. I lavori li fanno i partner, la regia è nostra.",
+  "steps": [
+   [
+    "Ascolto",
+    "Brief e sopralluogo",
+    "Obiettivi, pubblico, budget e vincoli. Leggiamo con te il regolamento tecnico della fiera o visitiamo la location."
+   ],
+   [
+    "Progetto",
+    "Concept e render 3D",
+    "Con progettisti partner definiamo pianta, viste, materiali e grafica. Lo rivediamo insieme finché non è quello che vuoi."
+   ],
+   [
+    "Rete",
+    "Selezione dei partner",
+    "Confrontiamo preventivi di allestitori e fornitori qualificati e scegliamo i più adatti per qualità, tempi e costi."
+   ],
+   [
+    "Controllo",
+    "I partner costruiscono, noi verifichiamo",
+    "Seguiamo laboratori e fornitori, controlliamo campioni, stampe e tempi di consegna prima della partenza."
+   ],
+   [
+    "Montaggio",
+    "Regia in fiera",
+    "L'allestitore monta, noi coordiniamo: allacci, pass, sicurezza e dichiarazione di corretto montaggio. Restiamo finché è tutto perfetto."
+   ],
+   [
+    "Evento",
+    "Assistenza e smontaggio",
+    "Siamo il tuo punto di contatto durante l'evento, poi organizziamo smontaggio, smaltimento o stoccaggio per la prossima edizione."
+   ]
+  ]
+ },
+ "network": {
+  "title": "Il partner giusto per ogni lavoro. Scelto da noi.",
+  "lead": "Per ogni progetto selezioniamo i partner più adatti per tipo di lavoro, zona e budget. Tu parli con noi, noi coordiniamo tutti gli altri.",
+  "canvas_aria": "Rete di fornitori coordinati da Jecta Media",
+  "hubs": [
+   "Allestitori",
+   "Strutture",
+   "Stampa",
+   "Luci e audio",
+   "Arredi",
+   "Logistica"
+  ],
+  "pros": [
+   [
+    "Un contratto, un referente",
+    "Niente dieci fornitori da rincorrere: rispondiamo noi di tempi, qualità e risultato."
+   ],
+   [
+    "Partner scelti per ogni progetto",
+    "Il fornitore giusto per uno stand di 16 m² non è lo stesso di un'isola di 200 m²."
+   ],
+   [
+    "Preventivi chiari",
+    "Voci separate per struttura, grafica, arredi, luci, trasporto e servizi."
+   ],
+   [
+    "Pratiche e sicurezza",
+    "Progetto all'ente fiera, allacci, pass e certificazioni seguiti da noi."
+   ]
+  ]
+ },
+ "types": {
+  "title": "Ogni stand parte dalla sua posizione nel padiglione.",
+  "lead": "I lati aperti decidono visibilità, flussi e progetto. Ti aiutiamo a scegliere lo spazio giusto prima ancora di disegnare.",
+  "open1": "1 lato aperto",
+  "openN": "{n} lati aperti",
+  "items": [
+   [
+    "In linea",
+    "Un solo fronte sul corridoio, tra due stand vicini. La soluzione più economica, ideale per la prima fiera."
+   ],
+   [
+    "Ad angolo",
+    "Due lati aperti su due corridoi: più passaggio e più visibilità con un costo ancora contenuto."
+   ],
+   [
+    "Penisola",
+    "Testa di fila con tre fronti liberi. Si vede da lontano e lascia spazio a reception e area incontri."
+   ],
+   [
+    "Isola",
+    "Quattro lati aperti, visibile da ogni direzione. Massimo impatto, progetto su misura e americana sospesa."
+   ]
+  ]
+ },
+ "faq": {
+  "title": "Domande frequenti",
+  "lead": "Quello che ci chiedono quasi tutti prima di partire.",
+  "items": [
+   [
+    "Costruite voi gli stand?",
+    "No. Siamo un'agenzia di organizzazione: non abbiamo laboratorio, magazzino o squadre di montaggio. Progettisti, allestitori, stampatori e service sono partner esterni che scegliamo per ogni progetto. Noi li coordiniamo, controlliamo tempi e qualità e ci assumiamo la responsabilità verso di te."
+   ],
+   [
+    "Con quanto anticipo dobbiamo contattarvi?",
+    "Per uno stand su misura conviene partire 3–4 mesi prima della fiera: servono tempo per il progetto, l'approvazione dell'ente fiera e la produzione. Per preallestiti ed eventi più semplici possono bastare 4–6 settimane."
+   ],
+   [
+    "Meglio uno stand preallestito o su misura?",
+    "Il preallestito costa meno ed è pronto in poco tempo, ma è uguale a molti altri. Il su misura racconta il tuo marchio e si può riusare in più fiere. Spesso la via giusta è un modulare personalizzato: ti mostriamo le opzioni con i costi a confronto."
+   ],
+   [
+    "Chi segue le pratiche con la fiera?",
+    "Noi. Inviamo il progetto secondo il regolamento tecnico, richiediamo allacci elettrici, acqua e aria compressa, organizziamo i pass di montaggio e raccogliamo la dichiarazione di corretto montaggio firmata dall'allestitore."
+   ],
+   [
+    "Come scegliete i fornitori?",
+    "Per ogni progetto chiediamo più preventivi a partner che conosciamo e valutiamo qualità, tempi, vicinanza alla sede dell'evento e costi. Ti presentiamo la proposta migliore, con le voci separate."
+   ],
+   [
+    "Cosa vi serve per un preventivo?",
+    "Fiera o location, date, metratura e tipo di stand (in linea, angolo, penisola o isola), un budget indicativo e i materiali del marchio. Se non hai ancora lo spazio, ti aiutiamo a sceglierlo."
+   ]
+  ]
+ },
+ "contact": {
+  "title": "Parliamo del tuo prossimo evento.",
+  "lead": "Dicci fiera, date e metratura: ti rispondiamo con una prima proposta e un preventivo indicativo.",
+  "name": "Nome e cognome",
+  "company": "Azienda",
+  "email": "Email",
+  "phone": "Telefono",
+  "type": "Tipo di progetto",
+  "types": [
+   "Stand fieristico",
+   "Evento aziendale",
+   "Mostra o esposizione",
+   "Showroom o pop-up",
+   "Altro"
+  ],
+  "size": "Metratura (m²)",
+  "size_ph": "es. 48",
+  "where": "Fiera, luogo e date",
+  "where_ph": "es. Fiera Milano Rho, 12–15 marzo",
+  "msg": "Cosa ti serve",
+  "msg_ph": "Raccontaci obiettivi, budget indicativo e idee",
+  "submit": "Invia la richiesta",
+  "note": "Quando confermi si apre la tua email con la richiesta già compilata.",
+  "sent_title": "Richiesta pronta.",
+  "sent_text": "Se la tua email non si è aperta, copia il riepilogo e invialo a {email}.",
+  "copy": "Copia riepilogo",
+  "copied": "Copiato",
+  "copy_fail": "Seleziona e copia il testo",
+  "error": "Controlla nome ed email.",
+  "sum_where": "Dove e quando",
+  "subject": "Richiesta di preventivo",
+  "area": "Sede in provincia di Treviso · Operiamo in tutta Italia e in Europa"
+ },
+ "footer": {
+  "tagline": "Agenzia di organizzazione eventi e fiere",
+  "languages": "Lingue"
+ },
+ "three": {
+  "phases": [
+   "La tua idea",
+   "Jecta sceglie i partner",
+   "Pedana",
+   "Struttura e pareti",
+   "Grafica e LED",
+   "Arredi",
+   "Luci e collaudo",
+   "Pronto per l'apertura"
+  ],
+  "who": [
+   "Ci racconti cosa sogni",
+   "Selezioniamo sei partner per il tuo progetto",
+   "Al lavoro: falegnameria partner",
+   "Al lavoro: strutturista e allestitore partner",
+   "Al lavoro: stampa e LED partner",
+   "Al lavoro: noleggio arredi partner",
+   "Al lavoro: service luci partner",
+   "Sei partner, una sola regia: Jecta Media"
+  ],
+  "tags": [
+   "Pedana",
+   "Pareti e vetri",
+   "Arredi",
+   "Grafica e LED",
+   "Struttura",
+   "Luci"
+  ],
+  "partners": [
+   [
+    "Falegnameria",
+    "pedana"
+   ],
+   [
+    "Allestitore",
+    "pareti"
+   ],
+   [
+    "Noleggio arredi",
+    "arredi"
+   ],
+   [
+    "Stampa e LED",
+    "grafica"
+   ],
+   [
+    "Strutturista",
+    "americana"
+   ],
+   [
+    "Service luci",
+    "luci"
+   ]
+  ],
+  "working": "al lavoro su: {job}",
+  "done": "fatto",
+  "selected": "selezionato",
+  "hub": "sceglie e coordina",
+  "idea": "La tua idea",
+  "idea_sub": "il punto di partenza",
+  "dims": [
+   "10,00 m",
+   "8,00 m",
+   "h 3,20 m",
+   "americana quadra 29 cm · h 4,85 m"
+  ],
+  "led": "Eventi · Fiere · Allestimenti",
+  "lightbox": "Dal progetto allo stand",
+  "totem": [
+   "Stand",
+   "Fiere",
+   "Eventi",
+   "Mostre"
+  ]
+ },
+ "svc": {
+  "home": "Home",
+  "includes": "Cosa organizziamo",
+  "partners": "I partner che scegliamo e coordiniamo",
+  "partners_note": "Non sono dipendenti di Jecta Media: sono professionisti esterni che selezioniamo per il tuo progetto.",
+  "process": "Come funziona",
+  "steps": [
+   [
+    "Ci racconti il progetto",
+    "Obiettivi, date, luogo e budget."
+   ],
+   [
+    "Scegliamo i partner",
+    "Confrontiamo i preventivi e ti proponiamo i migliori."
+   ],
+   [
+    "Coordiniamo i lavori",
+    "Controlliamo tempi, qualità e pratiche."
+   ],
+   [
+    "Tu vivi l'evento",
+    "Siamo il tuo unico referente fino alla fine."
+   ]
+  ],
+  "faq": "Domande frequenti",
+  "cta_title": "Hai un progetto in mente?",
+  "cta_text": "Raccontacelo: ti rispondiamo con una prima proposta e un preventivo indicativo.",
+  "other": "Altri servizi",
+  "agency_title": "Un'agenzia, non un laboratorio",
+  "agency_text": "Jecta Media non costruisce e non noleggia: organizza. Sceglie i professionisti giusti, li coordina e risponde del risultato. Tu hai un solo referente e un solo contratto.",
+  "you": "Tu",
+  "write": "Scrivici"
+ },
+ "services": [
+  {
+   "id": "stand",
+   "slug": "stand-fieristici",
+   "name": "Stand fieristici",
+   "card": "Organizziamo stand su misura, modulari o preallestiti: troviamo progettista e allestitore giusti e seguiamo ogni fase per te.",
+   "tags": [
+    "Su misura",
+    "Modulare",
+    "Preallestito"
+   ],
+   "title": "Stand fieristici su misura: progetto e allestimento coordinati | Jecta Media",
+   "description": "Agenzia per stand fieristici: troviamo progettista e allestitore giusti, coordiniamo produzione, montaggio e pratiche con la fiera. Un solo referente.",
+   "h1": "Stand fieristici: troviamo chi li progetta e li costruisce. Coordiniamo tutto noi.",
+   "intro": "Ti serve uno stand su misura, modulare o preallestito? Jecta Media non costruisce stand: seleziona progettisti e allestitori qualificati per il tuo progetto, confronta i preventivi e coordina ogni fase fino all'apertura della fiera.",
+   "includes": [
+    "Analisi dello spazio e scelta del tipo di stand: in linea, angolo, penisola o isola",
+    "Progetto e render 3D con designer partner",
+    "Selezione dell'allestitore e confronto dei preventivi",
+    "Grafica, arredi, luci e LED wall",
+    "Regia di montaggio e smontaggio in fiera"
+   ],
+   "partners": [
+    "Progettisti di stand",
+    "Allestitori e falegnamerie",
+    "Strutturisti e service luci",
+    "Stampatori e noleggio arredi"
+   ],
+   "faqs": [
+    [
+     "Quanto costa uno stand fieristico?",
+     "Dipende da metratura, tipo di stand, materiali e fiera. Un preallestito costa meno; uno su misura costa di più ma si può riutilizzare. Ti presentiamo preventivi a confronto con le voci separate, così sai sempre dove va il budget."
+    ],
+    [
+     "Lo stand si può riutilizzare in più fiere?",
+     "Sì. Con un progetto modulare chiediamo all'allestitore componenti adattabili a metrature diverse e organizziamo lo stoccaggio tra una fiera e l'altra."
+    ]
+   ]
+  },
+  {
+   "id": "fairs",
+   "slug": "partecipazione-fiere",
+   "name": "Fiere ed expo",
+   "card": "Gestiamo la tua partecipazione: scelta dello spazio, iscrizione, regolamento tecnico, allacci e pass di montaggio.",
+   "tags": [
+    "Iscrizione",
+    "Allacci",
+    "Pratiche"
+   ],
+   "title": "Organizzazione della partecipazione a fiere ed expo | Jecta Media",
+   "description": "Organizziamo la tua partecipazione a fiere in Italia e all'estero: spazio, iscrizione, regolamento tecnico, allacci, pass e logistica, con un solo referente.",
+   "h1": "Partecipare a una fiera senza pensieri: organizziamo tutto noi.",
+   "intro": "Dalla scelta della manifestazione allo smontaggio, gestiamo ogni passaggio organizzativo della tua partecipazione. I lavori tecnici li affidiamo a partner selezionati; tu hai un solo referente.",
+   "includes": [
+    "Scelta della fiera e dello spazio nel padiglione",
+    "Iscrizione e rapporti con l'ente fiera",
+    "Progetto secondo il regolamento tecnico e approvazioni",
+    "Allacci elettrici, acqua, aria compressa, pass e parcheggi",
+    "Trasporti, magazzino, hostess e catering"
+   ],
+   "partners": [
+    "Spedizionieri e logistica",
+    "Agenzie di hostess e interpreti",
+    "Catering e coffee break",
+    "Allestitori e service tecnici"
+   ],
+   "faqs": [
+    [
+     "Organizzate anche fiere all'estero?",
+     "Sì. Coordiniamo partner locali e gestiamo i rapporti con l'ente fiera, così tu segui tutto nella tua lingua con un solo referente."
+    ],
+    [
+     "Cosa ci serve per iniziare?",
+     "Il nome della fiera, le date, la metratura che pensi di prenotare, gli obiettivi e un budget indicativo. Se non hai ancora deciso, ti aiutiamo a scegliere."
+    ]
+   ]
+  },
+  {
+   "id": "events",
+   "slug": "eventi-aziendali",
+   "name": "Eventi aziendali",
+   "card": "Convention, lanci di prodotto, cene di gala: troviamo location, service, regia, catering e accoglienza e li coordiniamo.",
+   "tags": [
+    "Convention",
+    "Lanci",
+    "Gala"
+   ],
+   "title": "Organizzazione eventi aziendali: convention, lanci, cene di gala | Jecta Media",
+   "description": "Agenzia per eventi aziendali: troviamo location, service audio e video, regia, catering e allestimenti e li coordiniamo per convention, lanci e cene di gala.",
+   "h1": "Eventi aziendali: li organizziamo noi, li realizzano i migliori.",
+   "intro": "Convention, lanci di prodotto, cene di gala, meeting e team building: troviamo la location e i fornitori giusti e li dirigiamo come un'unica squadra, dal primo sopralluogo all'ultimo ospite.",
+   "includes": [
+    "Ricerca della location e sopralluoghi",
+    "Palco, scenografia e allestimenti",
+    "Audio, luci, video e regia",
+    "Catering, hostess e accoglienza degli ospiti",
+    "Inviti, accrediti e logistica"
+   ],
+   "partners": [
+    "Location e venue",
+    "Service audio, luci e video",
+    "Catering e banqueting",
+    "Hostess, fotografi e videomaker"
+   ],
+   "faqs": [
+    [
+     "Che tipo di eventi organizzate?",
+     "Convention, congressi, lanci di prodotto, cene aziendali, eventi per clienti e dipendenti, inaugurazioni. Per ognuno scegliamo partner specializzati in quel formato."
+    ],
+    [
+     "Potete gestire solo una parte dell'evento?",
+     "Sì. Possiamo occuparci solo della parte tecnica, dell'allestimento o della logistica, coordinandoci con i fornitori che hai già."
+    ]
+   ]
+  },
+  {
+   "id": "exhibitions",
+   "slug": "allestimento-mostre",
+   "name": "Mostre ed esposizioni",
+   "card": "Mostre temporanee e musei: coordiniamo progettisti, allestitori, illuminotecnici e grafici per percorsi e teche.",
+   "tags": [
+    "Percorsi",
+    "Teche",
+    "Luci"
+   ],
+   "title": "Allestimento di mostre ed esposizioni temporanee | Jecta Media",
+   "description": "Organizziamo allestimenti di mostre, musei ed esposizioni temporanee: coordiniamo progettisti, allestitori, illuminotecnici e grafici per percorsi, teche e pannelli.",
+   "h1": "Mostre ed esposizioni: coordiniamo chi le allestisce.",
+   "intro": "Per mostre temporanee, musei, archivi aziendali ed esposizioni itineranti mettiamo insieme progettisti, allestitori e tecnici esperti e li coordiniamo nel rispetto di tempi, budget e opere.",
+   "includes": [
+    "Progetto del percorso espositivo",
+    "Pannellature, pareti mobili e teche",
+    "Illuminazione museale",
+    "Grafica, didascalie e segnaletica",
+    "Trasporto, montaggio e smontaggio"
+   ],
+   "partners": [
+    "Architetti ed exhibit designer",
+    "Allestitori museali",
+    "Illuminotecnici",
+    "Grafici e stampatori"
+   ],
+   "faqs": [
+    [
+     "Lavorate anche con musei ed enti pubblici?",
+     "Sì. Organizziamo progetti per musei, fondazioni, comuni e aziende, coordinando fornitori abituati a lavorare con opere e spazi vincolati."
+    ],
+    [
+     "Gestite anche mostre itineranti?",
+     "Sì. Chiediamo ai partner allestimenti modulari, facili da smontare e trasportare, e organizziamo ogni tappa."
+    ]
+   ]
+  },
+  {
+   "id": "retail",
+   "slug": "showroom-temporary-store",
+   "name": "Showroom e pop-up",
+   "card": "Spazi temporanei e showroom: dal concept alla consegna chiavi in mano, con i partner più adatti per ogni lavorazione.",
+   "tags": [
+    "Temporary",
+    "Retail",
+    "Showroom"
+   ],
+   "title": "Showroom e temporary store chiavi in mano | Jecta Media",
+   "description": "Organizziamo showroom, temporary store e pop-up: dal concept alla consegna chiavi in mano, con i partner giusti per arredi, impianti, grafica e luci.",
+   "h1": "Showroom e pop-up store chiavi in mano.",
+   "intro": "Vuoi aprire un temporary store, rinnovare uno showroom o presentare un prodotto in uno spazio commerciale? Ti aiutiamo a definire il concept e coordiniamo i partner che lo realizzano, fino alla consegna delle chiavi.",
+   "includes": [
+    "Concept e progetto dello spazio",
+    "Arredi su misura ed espositori",
+    "Impianti elettrici e illuminazione",
+    "Vetrine, grafica e insegne",
+    "Pratiche, permessi e tempi di consegna"
+   ],
+   "partners": [
+    "Interior designer",
+    "Falegnamerie e arredatori",
+    "Elettricisti e illuminotecnici",
+    "Vetrinisti e stampatori"
+   ],
+   "faqs": [
+    [
+     "Quanto tempo serve per un temporary store?",
+     "Per un pop-up semplice possono bastare poche settimane; per uno showroom su misura servono di solito alcuni mesi tra progetto, produzione e posa."
+    ],
+    [
+     "Vi occupate anche dei permessi?",
+     "Coordiniamo le pratiche necessarie con professionisti abilitati, così sai sempre cosa serve e quando."
+    ]
+   ]
+  },
+  {
+   "id": "graphics",
+   "slug": "grafica-led-wall",
+   "name": "Grafica e tecnologie",
+   "card": "Stampa grande formato, tessuti retroilluminati, LED wall e insegne: scegliamo i fornitori e controlliamo tempi e qualità.",
+   "tags": [
+    "Stampa",
+    "LED wall",
+    "Insegne"
+   ],
+   "title": "Stampa grande formato, LED wall e grafica per stand ed eventi | Jecta Media",
+   "description": "Coordiniamo stampa grande formato, tessuti retroilluminati, LED wall, insegne e totem per stand, eventi e negozi: scegliamo i fornitori e controlliamo tempi e qualità.",
+   "h1": "Grafica, LED wall e tecnologie: scegliamo chi le produce.",
+   "intro": "Grafica e tecnologia fanno vedere il tuo marchio da lontano. Selezioniamo stampatori, service video e produttori di insegne adatti al progetto, verifichiamo file e campioni e coordiniamo consegna e posa.",
+   "includes": [
+    "Stampa grande formato su PVC, forex e tessuto",
+    "Lightbox e tessuti retroilluminati",
+    "LED wall, monitor e contenuti video",
+    "Insegne, totem e segnaletica",
+    "Controllo di file, campioni e posa"
+   ],
+   "partners": [
+    "Stampatori grande formato",
+    "Service LED e video",
+    "Produttori di insegne",
+    "Grafici e motion designer"
+   ],
+   "faqs": [
+    [
+     "Potete usare la grafica che abbiamo già?",
+     "Sì. Verifichiamo i file con lo stampatore (formati, risoluzione, abbondanze) e, se serve, coinvolgiamo un grafico partner per adattarli."
+    ],
+    [
+     "Il LED wall si noleggia o si compra?",
+     "Per fiere ed eventi di solito conviene il noleggio con tecnico incluso; ti presentiamo le due opzioni con i costi a confronto."
+    ]
+   ]
+  }
+ ]
+}
