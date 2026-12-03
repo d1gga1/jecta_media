@@ -1,104 +1,607 @@
 {
-"meta": {"lang": "en", "hreflang": "en", "locale": "en_GB", "dir": "ltr", "name": "English", "short": "EN",
-  "title": "Jecta Media · Trade fair, stand and event agency: we find the right partners",
-  "description": "Jecta Media is an agency that organises trade fairs, exhibition stands, corporate events and exhibitions: it selects the right partners (designers, stand builders, AV) and coordinates them for you. One point of contact.",
-  "og_title": "Jecta Media · We find the right partners to bring your ideas to life",
-  "og_description": "Trade fair, stand and event organising agency. We are not stand builders: we select and coordinate the best professionals for your project."},
-"nav": {"about": "About us", "services": "Services", "method": "Method", "network": "Network", "stands": "Stands", "faq": "FAQ", "contact": "Contact", "quote": "Request a quote", "home_aria": "Jecta Media, home", "sections": "Sections", "language": "Language"},
-"hero": {"title": "We find the right partners to bring your ideas to life.",
-  "lead": "We are not stand builders. We are the agency that listens to your project, chooses the best professionals to deliver it and coordinates them from the first sketch to event day. You only talk to us.",
-  "cta1": "Tell us about your project", "cta2": "How we work", "hint": "Scroll to take the stand apart",
-  "readout_top": "Your project · 10 × 8 m stand", "replay": "Rebuild the stand",
+ "meta": {
+  "lang": "en",
+  "hreflang": "en",
+  "locale": "en_GB",
+  "dir": "ltr",
+  "name": "English",
+  "short": "EN",
+  "title": "Turnkey trade fair stand & event agency in Italy | Jecta Media",
+  "description": "From the first 3D render to final dismantling: we find and coordinate designers, stand builders and suppliers for your stand or event in Italy and Europe. One contact.",
+  "og_title": "Jecta Media · Turnkey stands and events, from render to dismantling",
+  "og_description": "Trade fair, stand and event organising agency. We are not stand builders: we select and coordinate the best professionals for your project."
+ },
+ "nav": {
+  "about": "About us",
+  "services": "Services",
+  "method": "Method",
+  "network": "Network",
+  "stands": "Stands",
+  "faq": "FAQ",
+  "contact": "Contact",
+  "quote": "Request a quote",
+  "home_aria": "Jecta Media, home",
+  "sections": "Sections",
+  "language": "Language"
+ },
+ "hero": {
+  "title": "Turnkey stands and events, from the first render to dismantling.",
+  "lead": "We are not stand builders: we are the agency that finds the right designers, stand builders and suppliers for you and coordinates them from the first 3D render to the final dismantling. You talk only to us and don't have to deal with anything.",
+  "cta1": "Tell us about your project",
+  "cta2": "How we work",
+  "hint": "Scroll to take the stand apart",
+  "readout_top": "Your project · 10 × 8 m stand",
+  "replay": "Rebuild the stand",
   "canvas_aria": "3D animation: Jecta Media selects six partners and coordinates the build of a 10 by 8 metre stand",
   "xp_title": "Every layer, its own specialist.",
   "xp_text": "A stand is the work of six different trades. We do none of them ourselves: our job is to choose them, coordinate them and guarantee you the result.",
-  "layers": [["Platform", "Carpenter: oak floor, aluminium edging, perimeter LED"], ["Walls and glass", "Stand builder: walls, glass meeting room, storage"], ["Furniture", "Furniture rental: reception, lounge, meeting room, displays"], ["Graphics and LED", "Print and video: LED wall, curved lightbox, totems, hanging banner"], ["Structure", "Rigging company: 29 cm box truss on four towers"], ["Lighting", "Lighting company: ten spotlights, focusing and testing"]]},
-"marquee": ["Stands", "Trade fairs", "Events", "Exhibitions", "Showrooms", "Conventions", "Pop-ups", "Fit-outs"],
-"manifesto": {"aria": "What we are", "no": ["We don't build stands.", "We don't rent chairs.", "We don't print graphics."], "yes": ["We find who does it best", "and put them to work on your project."]},
-"roles": {"title": "We are an agency, not a workshop.",
+  "layers": [
+   [
+    "Platform",
+    "Carpenter: oak floor, aluminium edging, perimeter LED"
+   ],
+   [
+    "Walls and glass",
+    "Stand builder: walls, glass meeting room, storage"
+   ],
+   [
+    "Furniture",
+    "Furniture rental: reception, lounge, meeting room, displays"
+   ],
+   [
+    "Graphics and LED",
+    "Print and video: LED wall, curved lightbox, totems, hanging banner"
+   ],
+   [
+    "Structure",
+    "Rigging company: 29 cm box truss on four towers"
+   ],
+   [
+    "Lighting",
+    "Lighting company: ten spotlights, focusing and testing"
+   ]
+  ]
+ },
+ "marquee": [
+  "Stands",
+  "Trade fairs",
+  "Events",
+  "Exhibitions",
+  "Showrooms",
+  "Conventions",
+  "Pop-ups",
+  "Fit-outs"
+ ],
+ "manifesto": {
+  "aria": "What we are",
+  "no": [
+   "We don't build stands.",
+   "We don't rent chairs.",
+   "We don't print graphics."
+  ],
+  "yes": [
+   "We find who does it best",
+   "and put them to work on your project."
+  ]
+ },
+ "roles": {
+  "title": "We are an agency, not a workshop.",
   "lead": "We have no carpentry shop, warehouse or installation crews. Our job is to organise: choose the right professionals for each project, coordinate them and answer to you for the result.",
-  "you_label": "You", "you_title": "You tell us what you need", "you_text": "Trade fair or event, dates, goals and budget. Then you can focus on your clients.",
-  "us_title": "We organise and coordinate", "us_list": ["Brief, idea and budget", "Selecting the right partners", "Quotes compared side by side", "Schedules, permits and quality control", "One contact and one contract"],
-  "partners_label": "Our partners", "partners_title": "They deliver", "partners_list": ["Designers", "Stand builders and carpenters", "Print, LED, lighting and audio", "Furniture, hostesses and logistics"]},
-"services_sec": {"title": "What we organise for you.", "lead": "For each project we assemble the right team of external professionals and direct it from start to finish. You don't have to search, compare or chase anyone.", "more": "Find out more"},
-"statement": "You focus on your clients. We organise everything else: [design], [suppliers], trade fair paperwork, [build-up], lighting, logistics and [dismantling].",
-"method": {"title": "How we work", "lead": "Six phases, one point of contact. Our partners do the work; we direct it.",
-  "steps": [["Listening", "Brief and site visit", "Goals, audience, budget and constraints. We read the trade fair's technical rules with you or visit the venue."], ["Design", "Concept and 3D renders", "With partner designers we define layout, views, materials and graphics, and refine them with you until they are exactly right."], ["Network", "Choosing partners", "We compare quotes from qualified stand builders and suppliers and pick the best fit for quality, timing and cost."], ["Control", "Partners build, we check", "We follow workshops and suppliers, checking samples, prints and delivery times before anything ships."], ["Build-up", "On-site direction", "The stand builder installs, we coordinate: utilities, passes, safety and the certificate of correct assembly. We stay until everything is perfect."], ["Event", "Support and dismantling", "We are your contact during the event, then organise dismantling, disposal or storage for the next edition."]]},
-"network": {"title": "The right partner for every job. Chosen by us.", "lead": "For each project we select the best partners for the type of work, location and budget. You talk to us; we coordinate everyone else.", "canvas_aria": "Network of suppliers coordinated by Jecta Media",
-  "hubs": ["Stand builders", "Structures", "Print", "Lighting and audio", "Furniture", "Logistics"],
-  "pros": [["One contract, one contact", "No chasing ten suppliers: we answer for timing, quality and results."], ["Partners chosen for each project", "The right supplier for a 16 m² stand is not the same as for a 200 m² island."], ["Clear quotes", "Separate items for structure, graphics, furniture, lighting, transport and services."], ["Permits and safety", "Plans submitted to the organiser, utilities, passes and certificates handled by us."]]},
-"types": {"title": "Every stand starts from its position in the hall.", "lead": "Open sides decide visibility, visitor flow and design. We help you choose the right space before anyone starts drawing.", "open1": "1 open side", "openN": "{n} open sides",
-  "items": [["Inline", "A single front on the aisle, between two neighbouring stands. The most affordable option, ideal for a first trade fair."], ["Corner", "Two sides open onto two aisles: more footfall and visibility at a still modest cost."], ["Peninsula", "End of a row with three open fronts. Visible from afar, with room for a reception and meeting area."], ["Island", "Four open sides, visible from every direction. Maximum impact, custom design and suspended truss."]]},
-"faq": {"title": "Frequently asked questions", "lead": "What almost everyone asks us before getting started.",
-  "items": [["Do you build the stands yourselves?", "No. We are an organising agency: we have no workshop, warehouse or installation crews. Designers, stand builders, printers and AV companies are external partners we choose for each project. We coordinate them, check timing and quality and take responsibility towards you."], ["How far in advance should we contact you?", "For a custom stand, start 3–4 months before the fair: you need time for design, the organiser's approval and production. For shell-scheme stands and simpler events, 4–6 weeks can be enough."], ["Shell-scheme or custom stand?", "Shell scheme costs less and is ready quickly, but looks like many others. A custom stand tells your brand's story and can be reused at several fairs. Often the best route is a customised modular stand: we show you the options with costs side by side."], ["Who handles the paperwork with the trade fair?", "We do. We submit the design according to the technical regulations, order electricity, water and compressed air, arrange build-up passes and collect the certificate of correct assembly signed by the stand builder."], ["How do you choose suppliers?", "For each project we request several quotes from partners we know and assess quality, timing, proximity to the venue and cost. We present the best proposal with separate line items."], ["What do you need for a quote?", "Trade fair or venue, dates, floor area and stand type (inline, corner, peninsula or island), an indicative budget and your brand materials. If you don't have a space yet, we'll help you choose one."]]},
-"contact": {"title": "Let's talk about your next event.", "lead": "Tell us the fair, dates and floor area: we'll reply with an initial proposal and an indicative quote.",
-  "name": "Full name", "company": "Company", "email": "Email", "phone": "Phone", "type": "Project type",
-  "types": ["Trade fair stand", "Corporate event", "Exhibition", "Showroom or pop-up", "Other"],
-  "size": "Floor area (m²)", "size_ph": "e.g. 48", "where": "Fair, venue and dates", "where_ph": "e.g. Fiera Milano Rho, 12–15 March",
-  "msg": "What you need", "msg_ph": "Tell us your goals, indicative budget and ideas",
-  "submit": "Send request", "note": "When you confirm, your email app opens with the request already filled in.",
-  "sent_title": "Request ready.", "sent_text": "If your email app didn't open, copy the summary and send it to {email}.",
-  "copy": "Copy summary", "copied": "Copied", "copy_fail": "Select and copy the text", "error": "Please check your name and email.",
-  "sum_where": "Where and when", "subject": "Quote request", "area": "Based in the province of Treviso, Italy · Working across Italy and Europe"},
-"footer": {"tagline": "Event and trade fair organising agency", "languages": "Languages"},
-"three": {"phases": ["Your idea", "Jecta chooses the partners", "Platform", "Structure and walls", "Graphics and LED", "Furniture", "Lighting and testing", "Ready to open"],
-  "who": ["You tell us your vision", "We select six partners for your project", "At work: partner carpenter", "At work: partner riggers and stand builder", "At work: partner print and LED", "At work: partner furniture rental", "At work: partner lighting company", "Six partners, one director: Jecta Media"],
-  "tags": ["Platform", "Walls and glass", "Furniture", "Graphics and LED", "Structure", "Lighting"],
-  "partners": [["Carpenter", "platform"], ["Stand builder", "walls"], ["Furniture rental", "furniture"], ["Print and LED", "graphics"], ["Rigging", "truss"], ["Lighting", "lights"]],
-  "working": "working on: {job}", "done": "done", "selected": "selected", "hub": "chooses and coordinates", "idea": "Your idea", "idea_sub": "the starting point",
-  "dims": ["10.00 m", "8.00 m", "h 3.20 m", "29 cm box truss · h 4.85 m"], "led": "Events · Trade fairs · Fit-outs", "lightbox": "From design to stand", "totem": ["Stands", "Fairs", "Events", "Exhibits"]},
-"svc": {"home": "Home", "includes": "What we organise", "partners": "The partners we choose and coordinate", "partners_note": "They are not Jecta Media employees: they are external professionals we select for your project.",
-  "process": "How it works", "steps": [["Tell us about the project", "Goals, dates, venue and budget."], ["We choose the partners", "We compare quotes and propose the best."], ["We coordinate the work", "We check timing, quality and permits."], ["You enjoy the event", "We are your single contact to the end."]],
-  "faq": "Frequently asked questions", "cta_title": "Have a project in mind?", "cta_text": "Tell us about it: we'll reply with an initial proposal and an indicative quote.",
-  "other": "Other services", "agency_title": "An agency, not a workshop", "agency_text": "Jecta Media doesn't build or rent: it organises. It chooses the right professionals, coordinates them and answers for the result. You have one contact and one contract.", "you": "You", "write": "Email us"},
-"services": [
- {"id": "stand", "name": "Trade fair stands", "card": "We organise custom, modular or shell-scheme stands: we find the right designer and stand builder and follow every phase for you.", "tags": ["Custom", "Modular", "Shell scheme"],
-  "title": "Custom trade fair stands: design and build coordinated for you | Jecta Media",
-  "description": "Exhibition stand agency: we find the right designer and stand builder and coordinate production, build-up and trade fair paperwork. One point of contact.",
-  "h1": "Trade fair stands: we find who designs and builds them. We coordinate everything.",
-  "intro": "Need a custom, modular or shell-scheme stand? Jecta Media doesn't build stands: it selects qualified designers and stand builders for your project, compares quotes and coordinates every phase until the fair opens.",
-  "includes": ["Space analysis and choice of stand type: inline, corner, peninsula or island", "Design and 3D renders with partner designers", "Choosing the stand builder and comparing quotes", "Graphics, furniture, lighting and LED walls", "On-site direction of build-up and dismantling"],
-  "partners": ["Stand designers", "Stand builders and carpenters", "Riggers and lighting companies", "Printers and furniture rental"],
-  "faqs": [["How much does a trade fair stand cost?", "It depends on floor area, stand type, materials and the fair. Shell scheme costs less; a custom stand costs more but can be reused. We present quotes side by side with separate items, so you always know where the budget goes."], ["Can the stand be reused at several fairs?", "Yes. With a modular design we ask the stand builder for components that adapt to different floor areas and we organise storage between fairs."]]},
- {"id": "fairs", "name": "Trade fairs and expos", "card": "We manage your participation: choosing the space, registration, technical rules, utilities and build-up passes.", "tags": ["Registration", "Utilities", "Paperwork"],
-  "title": "Trade fair and expo participation management | Jecta Media",
-  "description": "We organise your participation in trade fairs in Italy and abroad: space, registration, technical rules, utilities, passes and logistics, with one point of contact.",
-  "h1": "Exhibit at a trade fair, stress-free: we organise everything.",
-  "intro": "From choosing the show to dismantling, we handle every organisational step of your participation. Technical work goes to selected partners; you have one point of contact.",
-  "includes": ["Choosing the fair and the space in the hall", "Registration and relations with the organiser", "Design to the technical regulations and approvals", "Electricity, water, compressed air, passes and parking", "Shipping, storage, hostesses and catering"],
-  "partners": ["Freight forwarders and logistics", "Hostess and interpreter agencies", "Catering and coffee breaks", "Stand builders and technical services"],
-  "faqs": [["Do you also organise fairs abroad?", "Yes. We coordinate local partners and handle relations with the organiser, so you follow everything in your language with one point of contact."], ["What do you need to get started?", "The name of the fair, the dates, the floor area you plan to book, your goals and an indicative budget. If you haven't decided yet, we'll help you choose."]]},
- {"id": "events", "name": "Corporate events", "card": "Conventions, product launches, gala dinners: we find the venue, AV, production, catering and hospitality and coordinate them.", "tags": ["Conventions", "Launches", "Galas"],
-  "title": "Corporate event organisation: conventions, launches, gala dinners | Jecta Media",
-  "description": "Corporate event agency: we find the venue, audio-visual, show direction, catering and set design and coordinate them for conventions, launches and gala dinners.",
-  "h1": "Corporate events: we organise them, the best deliver them.",
-  "intro": "Conventions, product launches, gala dinners, meetings and team building: we find the right venue and suppliers and direct them as one team, from the first site visit to the last guest.",
-  "includes": ["Venue search and site visits", "Stage, set design and fit-out", "Audio, lighting, video and show direction", "Catering, hostesses and guest hospitality", "Invitations, accreditation and logistics"],
-  "partners": ["Venues", "Audio, lighting and video companies", "Catering and banqueting", "Hostesses, photographers and videographers"],
-  "faqs": [["What kind of events do you organise?", "Conventions, conferences, product launches, company dinners, client and employee events, openings. For each one we choose partners specialised in that format."], ["Can you handle just part of the event?", "Yes. We can take care of just the technical side, the set-up or the logistics, working alongside the suppliers you already have."]]},
- {"id": "exhibitions", "name": "Exhibitions", "card": "Temporary exhibitions and museums: we coordinate designers, fitters, lighting designers and graphic designers for routes and showcases.", "tags": ["Routes", "Showcases", "Lighting"],
-  "title": "Exhibition design and fit-out for temporary exhibitions | Jecta Media",
-  "description": "We organise fit-outs for exhibitions, museums and temporary shows: coordinating designers, fitters, lighting designers and graphic designers for routes, showcases and panels.",
-  "h1": "Exhibitions: we coordinate the people who install them.",
-  "intro": "For temporary exhibitions, museums, corporate archives and touring shows we bring together expert designers, fitters and technicians and coordinate them while respecting timing, budget and the works on display.",
-  "includes": ["Exhibition route design", "Panels, movable walls and showcases", "Museum lighting", "Graphics, captions and signage", "Transport, installation and dismantling"],
-  "partners": ["Architects and exhibit designers", "Museum fitters", "Lighting designers", "Graphic designers and printers"],
-  "faqs": [["Do you work with museums and public bodies?", "Yes. We organise projects for museums, foundations, municipalities and companies, coordinating suppliers used to working with artworks and protected spaces."], ["Do you handle touring exhibitions?", "Yes. We ask partners for modular fit-outs that are easy to dismantle and transport, and we organise every stop."]]},
- {"id": "retail", "name": "Showrooms and pop-ups", "card": "Temporary spaces and showrooms: from concept to turnkey handover, with the best partners for each job.", "tags": ["Temporary", "Retail", "Showroom"],
-  "title": "Turnkey showrooms and pop-up stores | Jecta Media",
-  "description": "We organise showrooms, temporary stores and pop-ups: from concept to turnkey handover, with the right partners for furniture, systems, graphics and lighting.",
-  "h1": "Turnkey showrooms and pop-up stores.",
-  "intro": "Opening a temporary store, renovating a showroom or launching a product in a retail space? We help you define the concept and coordinate the partners who build it, right up to handing over the keys.",
-  "includes": ["Concept and space design", "Custom furniture and displays", "Electrical systems and lighting", "Window displays, graphics and signs", "Permits, approvals and delivery times"],
-  "partners": ["Interior designers", "Joiners and furniture makers", "Electricians and lighting designers", "Window dressers and printers"],
-  "faqs": [["How long does a pop-up store take?", "A simple pop-up can take just a few weeks; a custom showroom usually needs a few months for design, production and installation."], ["Do you handle permits too?", "We coordinate the necessary paperwork with qualified professionals, so you always know what is needed and when."]]},
- {"id": "graphics", "name": "Graphics and technology", "card": "Large-format print, backlit fabrics, LED walls and signage: we choose the suppliers and check timing and quality.", "tags": ["Print", "LED walls", "Signage"],
-  "title": "Large-format printing, LED walls and graphics for stands and events | Jecta Media",
-  "description": "We coordinate large-format printing, backlit fabrics, LED walls, signs and totems for stands, events and shops: choosing the suppliers and checking timing and quality.",
-  "h1": "Graphics, LED walls and technology: we choose who produces them.",
-  "intro": "Graphics and technology make your brand visible from afar. We select printers, video companies and sign makers suited to the project, check files and samples and coordinate delivery and installation.",
-  "includes": ["Large-format printing on PVC, foam board and fabric", "Lightboxes and backlit fabrics", "LED walls, screens and video content", "Signs, totems and wayfinding", "File, sample and installation checks"],
-  "partners": ["Large-format printers", "LED and video companies", "Sign makers", "Graphic and motion designers"],
-  "faqs": [["Can you use the graphics we already have?", "Yes. We check the files with the printer (formats, resolution, bleed) and, if needed, bring in a partner designer to adapt them."], ["Should we rent or buy an LED wall?", "For fairs and events renting with a technician included is usually better value; we show you both options with costs side by side."]]}
-]
+  "you_label": "You",
+  "you_title": "You tell us what you need",
+  "you_text": "Trade fair or event, dates, goals and budget. Then you can focus on your clients.",
+  "us_title": "We organise and coordinate",
+  "us_list": [
+   "Brief, idea and budget",
+   "Selecting the right partners",
+   "Quotes compared side by side",
+   "Schedules, permits and quality control",
+   "One contact and one contract"
+  ],
+  "partners_label": "Our partners",
+  "partners_title": "They deliver",
+  "partners_list": [
+   "Designers",
+   "Stand builders and carpenters",
+   "Print, LED, lighting and audio",
+   "Furniture, hostesses and logistics"
+  ]
+ },
+ "services_sec": {
+  "title": "What we organise for you.",
+  "lead": "For each project we assemble the right team of external professionals and direct it from start to finish. You don't have to search, compare or chase anyone.",
+  "more": "Find out more"
+ },
+ "statement": "You focus on your clients. We organise everything else: [design], [suppliers], trade fair paperwork, [build-up], lighting, logistics and [dismantling].",
+ "method": {
+  "title": "How we work",
+  "lead": "Six phases, one point of contact. Our partners do the work; we direct it.",
+  "steps": [
+   [
+    "Listening",
+    "Brief and site visit",
+    "Goals, audience, budget and constraints. We read the trade fair's technical rules with you or visit the venue."
+   ],
+   [
+    "Design",
+    "Concept and 3D renders",
+    "With partner designers we define layout, views, materials and graphics, and refine them with you until they are exactly right."
+   ],
+   [
+    "Network",
+    "Choosing partners",
+    "We compare quotes from qualified stand builders and suppliers and pick the best fit for quality, timing and cost."
+   ],
+   [
+    "Control",
+    "Partners build, we check",
+    "We follow workshops and suppliers, checking samples, prints and delivery times before anything ships."
+   ],
+   [
+    "Build-up",
+    "On-site direction",
+    "The stand builder installs, we coordinate: utilities, passes, safety and the certificate of correct assembly. We stay until everything is perfect."
+   ],
+   [
+    "Event",
+    "Support and dismantling",
+    "We are your contact during the event, then organise dismantling, disposal or storage for the next edition."
+   ]
+  ]
+ },
+ "network": {
+  "title": "The right partner for every job. Chosen by us.",
+  "lead": "For each project we select the best partners for the type of work, location and budget. You talk to us; we coordinate everyone else.",
+  "canvas_aria": "Network of suppliers coordinated by Jecta Media",
+  "hubs": [
+   "Stand builders",
+   "Structures",
+   "Print",
+   "Lighting and audio",
+   "Furniture",
+   "Logistics"
+  ],
+  "pros": [
+   [
+    "One contract, one contact",
+    "No chasing ten suppliers: we answer for timing, quality and results."
+   ],
+   [
+    "Partners chosen for each project",
+    "The right supplier for a 16 m² stand is not the same as for a 200 m² island."
+   ],
+   [
+    "Clear quotes",
+    "Separate items for structure, graphics, furniture, lighting, transport and services."
+   ],
+   [
+    "Permits and safety",
+    "Plans submitted to the organiser, utilities, passes and certificates handled by us."
+   ]
+  ]
+ },
+ "types": {
+  "title": "Every stand starts from its position in the hall.",
+  "lead": "Open sides decide visibility, visitor flow and design. We help you choose the right space before anyone starts drawing.",
+  "open1": "1 open side",
+  "openN": "{n} open sides",
+  "items": [
+   [
+    "Inline",
+    "A single front on the aisle, between two neighbouring stands. The most affordable option, ideal for a first trade fair."
+   ],
+   [
+    "Corner",
+    "Two sides open onto two aisles: more footfall and visibility at a still modest cost."
+   ],
+   [
+    "Peninsula",
+    "End of a row with three open fronts. Visible from afar, with room for a reception and meeting area."
+   ],
+   [
+    "Island",
+    "Four open sides, visible from every direction. Maximum impact, custom design and suspended truss."
+   ]
+  ]
+ },
+ "faq": {
+  "title": "Frequently asked questions",
+  "lead": "What almost everyone asks us before getting started.",
+  "items": [
+   [
+    "Do you build the stands yourselves?",
+    "No. We are an organising agency: we have no workshop, warehouse or installation crews. Designers, stand builders, printers and AV companies are external partners we choose for each project. We coordinate them, check timing and quality and take responsibility towards you."
+   ],
+   [
+    "How far in advance should we contact you?",
+    "For a custom stand, start 3–4 months before the fair: you need time for design, the organiser's approval and production. For shell-scheme stands and simpler events, 4–6 weeks can be enough."
+   ],
+   [
+    "Shell-scheme or custom stand?",
+    "Shell scheme costs less and is ready quickly, but looks like many others. A custom stand tells your brand's story and can be reused at several fairs. Often the best route is a customised modular stand: we show you the options with costs side by side."
+   ],
+   [
+    "Who handles the paperwork with the trade fair?",
+    "We do. We submit the design according to the technical regulations, order electricity, water and compressed air, arrange build-up passes and collect the certificate of correct assembly signed by the stand builder."
+   ],
+   [
+    "How do you choose suppliers?",
+    "For each project we request several quotes from partners we know and assess quality, timing, proximity to the venue and cost. We present the best proposal with separate line items."
+   ],
+   [
+    "What do you need for a quote?",
+    "Trade fair or venue, dates, floor area and stand type (inline, corner, peninsula or island), an indicative budget and your brand materials. If you don't have a space yet, we'll help you choose one."
+   ]
+  ]
+ },
+ "contact": {
+  "title": "Let's talk about your next event.",
+  "lead": "Tell us the fair, dates and floor area: we'll reply with an initial proposal and an indicative quote.",
+  "name": "Full name",
+  "company": "Company",
+  "email": "Email",
+  "phone": "Phone",
+  "type": "Project type",
+  "types": [
+   "Trade fair stand",
+   "Corporate event",
+   "Exhibition",
+   "Showroom or pop-up",
+   "Other"
+  ],
+  "size": "Floor area (m²)",
+  "size_ph": "e.g. 48",
+  "where": "Fair, venue and dates",
+  "where_ph": "e.g. Fiera Milano Rho, 12–15 March",
+  "msg": "What you need",
+  "msg_ph": "Tell us your goals, indicative budget and ideas",
+  "submit": "Send request",
+  "note": "When you confirm, your email app opens with the request already filled in.",
+  "sent_title": "Request ready.",
+  "sent_text": "If your email app didn't open, copy the summary and send it to {email}.",
+  "copy": "Copy summary",
+  "copied": "Copied",
+  "copy_fail": "Select and copy the text",
+  "error": "Please check your name and email.",
+  "sum_where": "Where and when",
+  "subject": "Quote request",
+  "area": "Based in the province of Treviso, Italy · Working across Italy and Europe"
+ },
+ "footer": {
+  "tagline": "Event and trade fair organising agency",
+  "languages": "Languages"
+ },
+ "three": {
+  "phases": [
+   "Your idea",
+   "Jecta chooses the partners",
+   "Platform",
+   "Structure and walls",
+   "Graphics and LED",
+   "Furniture",
+   "Lighting and testing",
+   "Ready to open"
+  ],
+  "who": [
+   "You tell us your vision",
+   "We select six partners for your project",
+   "At work: partner carpenter",
+   "At work: partner riggers and stand builder",
+   "At work: partner print and LED",
+   "At work: partner furniture rental",
+   "At work: partner lighting company",
+   "Six partners, one director: Jecta Media"
+  ],
+  "tags": [
+   "Platform",
+   "Walls and glass",
+   "Furniture",
+   "Graphics and LED",
+   "Structure",
+   "Lighting"
+  ],
+  "partners": [
+   [
+    "Carpenter",
+    "platform"
+   ],
+   [
+    "Stand builder",
+    "walls"
+   ],
+   [
+    "Furniture rental",
+    "furniture"
+   ],
+   [
+    "Print and LED",
+    "graphics"
+   ],
+   [
+    "Rigging",
+    "truss"
+   ],
+   [
+    "Lighting",
+    "lights"
+   ]
+  ],
+  "working": "working on: {job}",
+  "done": "done",
+  "selected": "selected",
+  "hub": "chooses and coordinates",
+  "idea": "Your idea",
+  "idea_sub": "the starting point",
+  "dims": [
+   "10.00 m",
+   "8.00 m",
+   "h 3.20 m",
+   "29 cm box truss · h 4.85 m"
+  ],
+  "led": "Events · Trade fairs · Fit-outs",
+  "lightbox": "From design to stand",
+  "totem": [
+   "Stands",
+   "Fairs",
+   "Events",
+   "Exhibits"
+  ]
+ },
+ "svc": {
+  "home": "Home",
+  "includes": "What we organise",
+  "partners": "The partners we choose and coordinate",
+  "partners_note": "They are not Jecta Media employees: they are external professionals we select for your project.",
+  "process": "How it works",
+  "steps": [
+   [
+    "Tell us about the project",
+    "Goals, dates, venue and budget."
+   ],
+   [
+    "We choose the partners",
+    "We compare quotes and propose the best."
+   ],
+   [
+    "We coordinate the work",
+    "We check timing, quality and permits."
+   ],
+   [
+    "You enjoy the event",
+    "We are your single contact to the end."
+   ]
+  ],
+  "faq": "Frequently asked questions",
+  "cta_title": "Have a project in mind?",
+  "cta_text": "Tell us about it: we'll reply with an initial proposal and an indicative quote.",
+  "other": "Other services",
+  "agency_title": "An agency, not a workshop",
+  "agency_text": "Jecta Media doesn't build or rent: it organises. It chooses the right professionals, coordinates them and answers for the result. You have one contact and one contract.",
+  "you": "You",
+  "write": "Email us"
+ },
+ "services": [
+  {
+   "id": "stand",
+   "name": "Trade fair stands",
+   "card": "We organise custom, modular or shell-scheme stands: we find the right designer and stand builder and follow every phase for you.",
+   "tags": [
+    "Custom",
+    "Modular",
+    "Shell scheme"
+   ],
+   "title": "Custom trade fair stands: design and build coordinated for you | Jecta Media",
+   "description": "Exhibition stand agency: we find the right designer and stand builder and coordinate production, build-up and trade fair paperwork. One point of contact.",
+   "h1": "Trade fair stands: we find who designs and builds them. We coordinate everything.",
+   "intro": "Need a custom, modular or shell-scheme stand? Jecta Media doesn't build stands: it selects qualified designers and stand builders for your project, compares quotes and coordinates every phase until the fair opens.",
+   "includes": [
+    "Space analysis and choice of stand type: inline, corner, peninsula or island",
+    "Design and 3D renders with partner designers",
+    "Choosing the stand builder and comparing quotes",
+    "Graphics, furniture, lighting and LED walls",
+    "On-site direction of build-up and dismantling"
+   ],
+   "partners": [
+    "Stand designers",
+    "Stand builders and carpenters",
+    "Riggers and lighting companies",
+    "Printers and furniture rental"
+   ],
+   "faqs": [
+    [
+     "How much does a trade fair stand cost?",
+     "It depends on floor area, stand type, materials and the fair. Shell scheme costs less; a custom stand costs more but can be reused. We present quotes side by side with separate items, so you always know where the budget goes."
+    ],
+    [
+     "Can the stand be reused at several fairs?",
+     "Yes. With a modular design we ask the stand builder for components that adapt to different floor areas and we organise storage between fairs."
+    ]
+   ]
+  },
+  {
+   "id": "fairs",
+   "name": "Trade fairs and expos",
+   "card": "We manage your participation: choosing the space, registration, technical rules, utilities and build-up passes.",
+   "tags": [
+    "Registration",
+    "Utilities",
+    "Paperwork"
+   ],
+   "title": "Trade fair and expo participation management | Jecta Media",
+   "description": "We organise your participation in trade fairs in Italy and abroad: space, registration, technical rules, utilities, passes and logistics, with one point of contact.",
+   "h1": "Exhibit at a trade fair, stress-free: we organise everything.",
+   "intro": "From choosing the show to dismantling, we handle every organisational step of your participation. Technical work goes to selected partners; you have one point of contact.",
+   "includes": [
+    "Choosing the fair and the space in the hall",
+    "Registration and relations with the organiser",
+    "Design to the technical regulations and approvals",
+    "Electricity, water, compressed air, passes and parking",
+    "Shipping, storage, hostesses and catering"
+   ],
+   "partners": [
+    "Freight forwarders and logistics",
+    "Hostess and interpreter agencies",
+    "Catering and coffee breaks",
+    "Stand builders and technical services"
+   ],
+   "faqs": [
+    [
+     "Do you also organise fairs abroad?",
+     "Yes. We coordinate local partners and handle relations with the organiser, so you follow everything in your language with one point of contact."
+    ],
+    [
+     "What do you need to get started?",
+     "The name of the fair, the dates, the floor area you plan to book, your goals and an indicative budget. If you haven't decided yet, we'll help you choose."
+    ]
+   ]
+  },
+  {
+   "id": "events",
+   "name": "Corporate events",
+   "card": "Conventions, product launches, gala dinners: we find the venue, AV, production, catering and hospitality and coordinate them.",
+   "tags": [
+    "Conventions",
+    "Launches",
+    "Galas"
+   ],
+   "title": "Corporate event organisation: conventions, launches, gala dinners | Jecta Media",
+   "description": "Corporate event agency: we find the venue, audio-visual, show direction, catering and set design and coordinate them for conventions, launches and gala dinners.",
+   "h1": "Corporate events: we organise them, the best deliver them.",
+   "intro": "Conventions, product launches, gala dinners, meetings and team building: we find the right venue and suppliers and direct them as one team, from the first site visit to the last guest.",
+   "includes": [
+    "Venue search and site visits",
+    "Stage, set design and fit-out",
+    "Audio, lighting, video and show direction",
+    "Catering, hostesses and guest hospitality",
+    "Invitations, accreditation and logistics"
+   ],
+   "partners": [
+    "Venues",
+    "Audio, lighting and video companies",
+    "Catering and banqueting",
+    "Hostesses, photographers and videographers"
+   ],
+   "faqs": [
+    [
+     "What kind of events do you organise?",
+     "Conventions, conferences, product launches, company dinners, client and employee events, openings. For each one we choose partners specialised in that format."
+    ],
+    [
+     "Can you handle just part of the event?",
+     "Yes. We can take care of just the technical side, the set-up or the logistics, working alongside the suppliers you already have."
+    ]
+   ]
+  },
+  {
+   "id": "exhibitions",
+   "name": "Exhibitions",
+   "card": "Temporary exhibitions and museums: we coordinate designers, fitters, lighting designers and graphic designers for routes and showcases.",
+   "tags": [
+    "Routes",
+    "Showcases",
+    "Lighting"
+   ],
+   "title": "Exhibition design and fit-out for temporary exhibitions | Jecta Media",
+   "description": "We organise fit-outs for exhibitions, museums and temporary shows: coordinating designers, fitters, lighting designers and graphic designers for routes, showcases and panels.",
+   "h1": "Exhibitions: we coordinate the people who install them.",
+   "intro": "For temporary exhibitions, museums, corporate archives and touring shows we bring together expert designers, fitters and technicians and coordinate them while respecting timing, budget and the works on display.",
+   "includes": [
+    "Exhibition route design",
+    "Panels, movable walls and showcases",
+    "Museum lighting",
+    "Graphics, captions and signage",
+    "Transport, installation and dismantling"
+   ],
+   "partners": [
+    "Architects and exhibit designers",
+    "Museum fitters",
+    "Lighting designers",
+    "Graphic designers and printers"
+   ],
+   "faqs": [
+    [
+     "Do you work with museums and public bodies?",
+     "Yes. We organise projects for museums, foundations, municipalities and companies, coordinating suppliers used to working with artworks and protected spaces."
+    ],
+    [
+     "Do you handle touring exhibitions?",
+     "Yes. We ask partners for modular fit-outs that are easy to dismantle and transport, and we organise every stop."
+    ]
+   ]
+  },
+  {
+   "id": "retail",
+   "name": "Showrooms and pop-ups",
+   "card": "Temporary spaces and showrooms: from concept to turnkey handover, with the best partners for each job.",
+   "tags": [
+    "Temporary",
+    "Retail",
+    "Showroom"
+   ],
+   "title": "Turnkey showrooms and pop-up stores | Jecta Media",
+   "description": "We organise showrooms, temporary stores and pop-ups: from concept to turnkey handover, with the right partners for furniture, systems, graphics and lighting.",
+   "h1": "Turnkey showrooms and pop-up stores.",
+   "intro": "Opening a temporary store, renovating a showroom or launching a product in a retail space? We help you define the concept and coordinate the partners who build it, right up to handing over the keys.",
+   "includes": [
+    "Concept and space design",
+    "Custom furniture and displays",
+    "Electrical systems and lighting",
+    "Window displays, graphics and signs",
+    "Permits, approvals and delivery times"
+   ],
+   "partners": [
+    "Interior designers",
+    "Joiners and furniture makers",
+    "Electricians and lighting designers",
+    "Window dressers and printers"
+   ],
+   "faqs": [
+    [
+     "How long does a pop-up store take?",
+     "A simple pop-up can take just a few weeks; a custom showroom usually needs a few months for design, production and installation."
+    ],
+    [
+     "Do you handle permits too?",
+     "We coordinate the necessary paperwork with qualified professionals, so you always know what is needed and when."
+    ]
+   ]
+  },
+  {
+   "id": "graphics",
+   "name": "Graphics and technology",
+   "card": "Large-format print, backlit fabrics, LED walls and signage: we choose the suppliers and check timing and quality.",
+   "tags": [
+    "Print",
+    "LED walls",
+    "Signage"
+   ],
+   "title": "Large-format printing, LED walls and graphics for stands and events | Jecta Media",
+   "description": "We coordinate large-format printing, backlit fabrics, LED walls, signs and totems for stands, events and shops: choosing the suppliers and checking timing and quality.",
+   "h1": "Graphics, LED walls and technology: we choose who produces them.",
+   "intro": "Graphics and technology make your brand visible from afar. We select printers, video companies and sign makers suited to the project, check files and samples and coordinate delivery and installation.",
+   "includes": [
+    "Large-format printing on PVC, foam board and fabric",
+    "Lightboxes and backlit fabrics",
+    "LED walls, screens and video content",
+    "Signs, totems and wayfinding",
+    "File, sample and installation checks"
+   ],
+   "partners": [
+    "Large-format printers",
+    "LED and video companies",
+    "Sign makers",
+    "Graphic and motion designers"
+   ],
+   "faqs": [
+    [
+     "Can you use the graphics we already have?",
+     "Yes. We check the files with the printer (formats, resolution, bleed) and, if needed, bring in a partner designer to adapt them."
+    ],
+    [
+     "Should we rent or buy an LED wall?",
+     "For fairs and events renting with a technician included is usually better value; we show you both options with costs side by side."
+    ]
+   ]
+  }
+ ]
 }

@@ -1,0 +1,399 @@
+{
+ "section_title": "Chiavi in mano, in ogni fiera.",
+ "section_lead": "Dal primo render 3D allo smontaggio finale seguiamo tutto noi: progettisti, allestitori, fornitori, pratiche e logistica. Scegli la fiera in cui esponi.",
+ "pages_label": "Fiere e città",
+ "home_faq_extra": [
+  [
+   "Seguite il cliente dal primo render fino allo smontaggio?",
+   "Sì, è esattamente il nostro lavoro. Dal brief prepariamo con un progettista partner il render 3D dello stand, poi scegliamo l'allestitore e i fornitori, gestiamo le pratiche con l'ente fiera, coordiniamo montaggio, assistenza durante la fiera e smontaggio finale. Tu hai un solo referente dall'inizio alla fine."
+  ],
+  [
+   "Devo cercare io allestitori e fornitori?",
+   "No. Troviamo noi l'allestitore, la falegnameria, lo stampatore, il service luci e LED, il noleggio arredi, la logistica e le hostess adatti al tuo progetto, confrontiamo i preventivi e li coordiniamo. Tu approvi il progetto e il preventivo, al resto pensiamo noi."
+  ],
+  [
+   "Lavorate anche fuori dal Veneto?",
+   "Sì. Abbiamo sede in provincia di Treviso ma seguiamo stand ed eventi in tutta Italia, per esempio a Fiera Milano Rho, Veronafiere, BolognaFiere, Fiera di Rimini, Vicenza, Padova e Pordenone, e nelle principali fiere europee."
+  ]
+ ],
+ "pages": [
+  {
+   "id": "turnkey",
+   "slug": "stand-chiavi-in-mano",
+   "name": "Stand chiavi in mano",
+   "card": "Un solo referente dal primo render 3D allo smontaggio: troviamo e coordiniamo tutti i fornitori al posto tuo.",
+   "title": "Stand chiavi in mano: dal render 3D allo smontaggio | Jecta Media",
+   "description": "Un solo referente dal primo render allo smontaggio finale: troviamo progettisti, allestitori e fornitori, seguiamo pratiche, montaggio e smontaggio. Tu non pensi a niente.",
+   "h1": "Stand chiavi in mano: dal primo render allo smontaggio, ci pensiamo noi.",
+   "intro": "Jecta Media segue il tuo stand dall'idea al giorno in cui viene smontato. Prepariamo il render 3D con progettisti partner, troviamo l'allestitore e i fornitori giusti, gestiamo pratiche, trasporti, montaggio, assistenza in fiera e smontaggio. Tu non devi cercare, confrontare o coordinare nessuno.",
+   "partners": [
+    "Progettisti 3D",
+    "Allestitori",
+    "Stampa e LED",
+    "Luci e audio",
+    "Arredi",
+    "Logistica"
+   ],
+   "includes_title": "Cosa è compreso",
+   "includes": [
+    "Brief, scelta dello spazio e lettura del regolamento tecnico della fiera",
+    "Concept e render 3D con progettisti partner, rivisti con te fino all'approvazione",
+    "Ricerca di allestitore, falegnameria, stampa, LED, luci, arredi e logistica",
+    "Preventivi messi a confronto, con le voci separate",
+    "Progetto all'ente fiera, allacci, pass e dichiarazione di corretto montaggio",
+    "Controllo di produzione, campioni, stampe e tempi di consegna",
+    "Regia di montaggio, assistenza durante la fiera e smontaggio finale",
+    "Smaltimento oppure stoccaggio dello stand per la fiera successiva"
+   ],
+   "sections": [
+    {
+     "h2": "Cosa devi fare tu: tre cose.",
+     "p": [
+      "Raccontarci obiettivi, date e budget. Approvare il render e il preventivo. Presentarti in fiera il giorno dell'apertura.",
+      "Tutto il resto lo organizziamo noi: chi progetta, chi costruisce, chi stampa, chi porta gli arredi, chi accende le luci e chi smonta alla fine. Un solo contratto, un solo referente, nessun fornitore da inseguire."
+     ]
+    },
+    {
+     "h2": "Agenzia, allestitore o fai da te?",
+     "p": [
+      "Se vai direttamente da un allestitore ottieni uno stand costruito bene, ma pratiche con la fiera, grafica, LED, arredi, hostess, trasporti e coordinamento restano spesso a te.",
+      "Se fai da te scegli ogni fornitore, ma devi confrontare preventivi, incastrare i tempi e rispondere dei problemi in fiera.",
+      "Con Jecta Media hai un'agenzia che sceglie per ogni progetto i partner più adatti per tipo di lavoro, zona e budget, li coordina e risponde a te del risultato finale."
+     ]
+    }
+   ],
+   "steps_title": "Dal primo render allo smontaggio, passo per passo",
+   "steps": [
+    [
+     "Brief",
+     "Ci racconti fiera, date, metratura, obiettivi e budget, anche con una telefonata."
+    ],
+    [
+     "Spazio e regole",
+     "Ti aiutiamo a scegliere lo spazio e leggiamo il regolamento tecnico della fiera."
+    ],
+    [
+     "Render 3D",
+     "Un progettista partner disegna lo stand; lo rivediamo con te finché non è giusto."
+    ],
+    [
+     "Fornitori",
+     "Troviamo allestitore e fornitori e ti presentiamo i preventivi a confronto."
+    ],
+    [
+     "Pratiche",
+     "Inviamo il progetto all'ente fiera e ordiniamo allacci, pass e servizi."
+    ],
+    [
+     "Produzione",
+     "Seguiamo laboratori e stampatori e controlliamo campioni e tempi."
+    ],
+    [
+     "Montaggio",
+     "L'allestitore monta, noi coordiniamo in fiera fino al collaudo."
+    ],
+    [
+     "Smontaggio",
+     "Assistenza durante la fiera, poi smontaggio, smaltimento o magazzino."
+    ]
+   ],
+   "faqs": [
+    [
+     "Cosa significa stand chiavi in mano?",
+     "Significa che ricevi lo stand finito e funzionante senza occuparti di nulla: progetto, render 3D, costruzione, grafica, luci, arredi, pratiche con la fiera, trasporto, montaggio, assistenza e smontaggio sono organizzati da un unico referente. Con Jecta Media quel referente siamo noi."
+    ],
+    [
+     "Cosa resta a carico mio?",
+     "Darci le informazioni iniziali (fiera, date, metratura, obiettivi, budget e materiali del marchio), approvare render e preventivo e partecipare alla fiera. Tutto il resto lo seguiamo noi."
+    ],
+    [
+     "Il render 3D è incluso?",
+     "Il render è il primo passo del progetto: lo prepariamo con un progettista partner partendo dal tuo brief e lo modifichiamo con te finché non è quello che vuoi. Prima di iniziare ti diciamo chiaramente se e quanto costa."
+    ],
+    [
+     "Perché non andare direttamente da un allestitore?",
+     "Un allestitore costruisce lo stand, ma raramente gestisce anche grafica, LED, arredi, hostess, logistica e pratiche con la fiera. Noi scegliamo l'allestitore più adatto al tuo progetto e coordiniamo anche tutti gli altri fornitori, così hai un solo contratto e un solo referente."
+    ],
+    [
+     "Seguite anche lo smontaggio?",
+     "Sì. Dopo la fiera organizziamo lo smontaggio nei tempi previsti dal regolamento, il ritiro dei materiali e, a scelta, lo smaltimento o lo stoccaggio per riutilizzare lo stand nella fiera successiva."
+    ],
+    [
+     "In quali fiere lavorate?",
+     "In tutta Italia e in Europa. Seguiamo spesso progetti a Fiera Milano Rho, Veronafiere, BolognaFiere, Fiera di Rimini e nelle fiere del Nordest come Vicenza, Padova e Pordenone."
+    ]
+   ]
+  },
+  {
+   "id": "milano",
+   "slug": "allestimento-stand-fiera-milano",
+   "name": "Fiera Milano Rho",
+   "card": "Stand chiavi in mano a Fiera Milano Rho e Milano City: render, allestitori, pratiche, montaggio e smontaggio.",
+   "title": "Allestimento stand Fiera Milano Rho chiavi in mano | Jecta Media",
+   "description": "Esponi a Fiera Milano Rho? Ti seguiamo dal render 3D allo smontaggio: troviamo allestitore e fornitori, gestiamo pratiche, allacci e pass. Un solo referente.",
+   "h1": "Stand a Fiera Milano Rho, chiavi in mano.",
+   "intro": "Fiera Milano Rho è uno dei quartieri fieristici più grandi d'Europa, con regole, tempi di montaggio e logistica che richiedono organizzazione. Ti seguiamo dal primo render allo smontaggio e scegliamo per te allestitori e fornitori abituati a lavorare in questo quartiere.",
+   "partners": [
+    "Progettisti 3D",
+    "Allestitori",
+    "Stampa e LED",
+    "Luci e audio",
+    "Arredi",
+    "Logistica"
+   ],
+   "includes_title": "Cosa organizziamo a Milano",
+   "includes": [
+    "Render 3D e progetto secondo il regolamento tecnico di Fiera Milano",
+    "Scelta di allestitori e fornitori adatti a metratura e tempi di montaggio",
+    "Invio del progetto, allacci, pass di montaggio e accessi per i mezzi",
+    "Grafica, LED wall, luci, arredi, hostess e catering sullo stand",
+    "Regia di montaggio, assistenza in fiera e smontaggio"
+   ],
+   "sections": [
+    {
+     "h2": "Le fiere che seguiamo a Milano",
+     "p": [
+      "Organizziamo stand per le manifestazioni di Fiera Milano Rho e di Milano, per esempio Salone del Mobile.Milano, EICMA, HostMilano, MIDO e Tuttofood, oltre a fiere di settore, congressi ed eventi aziendali in città."
+     ]
+    },
+    {
+     "h2": "Cosa sapere prima di esporre a Rho",
+     "p": [
+      "Nelle grandi manifestazioni i giorni di montaggio sono pochi e i corridoi molto trafficati: per questo il progetto va approvato con anticipo e i fornitori devono arrivare con orari precisi.",
+      "Durante le settimane delle fiere più grandi alberghi e trasporti a Milano si esauriscono presto: conviene muoversi mesi prima. Pensiamo noi anche a questo."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Con quanto anticipo devo partire per uno stand a Fiera Milano?",
+     "Per uno stand su misura conviene contattarci 3–4 mesi prima: servono tempo per il render, l'approvazione del progetto e la produzione. Per le manifestazioni più grandi, come il Salone del Mobile, è meglio partire ancora prima."
+    ],
+    [
+     "Usate allestitori di Milano?",
+     "Scegliamo per ogni progetto l'allestitore più adatto per qualità, tempi e costi, spesso con sede vicino al quartiere per ridurre trasporti e imprevisti."
+    ],
+    [
+     "Seguite anche eventi a Milano fuori dalla fiera?",
+     "Sì: convention, lanci di prodotto, temporary store e showroom in città, con location e fornitori scelti da noi."
+    ]
+   ]
+  },
+  {
+   "id": "verona",
+   "slug": "allestimento-stand-veronafiere",
+   "name": "Veronafiere",
+   "card": "Stand chiavi in mano a Veronafiere, da Vinitaly a Marmomac: dal render allo smontaggio.",
+   "title": "Allestimento stand Veronafiere e Vinitaly chiavi in mano | Jecta Media",
+   "description": "Stand chiavi in mano a Veronafiere per Vinitaly, Marmomac, Fieracavalli e altre fiere: render 3D, allestitori, pratiche, montaggio e smontaggio con un solo referente.",
+   "h1": "Stand a Veronafiere, dal render allo smontaggio.",
+   "intro": "Verona è a un'ora dalla nostra sede in provincia di Treviso: seguiamo i progetti a Veronafiere anche con sopralluoghi in quartiere. Dal render 3D allo smontaggio troviamo e coordiniamo allestitori e fornitori al posto tuo.",
+   "partners": [
+    "Progettisti 3D",
+    "Allestitori",
+    "Stampa e LED",
+    "Luci",
+    "Arredi",
+    "Hostess"
+   ],
+   "includes_title": "Cosa organizziamo a Verona",
+   "includes": [
+    "Render 3D e progetto secondo il regolamento di Veronafiere",
+    "Allestitori e falegnamerie scelti per il tuo stand",
+    "Banchi degustazione, cantine refrigerate, arredi e grafica per il vino",
+    "Pratiche, allacci, pass, trasporti e magazzino",
+    "Regia di montaggio, assistenza in fiera e smontaggio"
+   ],
+   "sections": [
+    {
+     "h2": "Le fiere che seguiamo a Verona",
+     "p": [
+      "Organizziamo stand per le manifestazioni di Veronafiere, come Vinitaly, Marmomac, Fieracavalli e Samoter, e per eventi aziendali a Verona e sul Lago di Garda."
+     ]
+    },
+    {
+     "h2": "Stand per Vinitaly",
+     "p": [
+      "A Vinitaly lo stand è prima di tutto un luogo di degustazione e di incontro: servono banchi, spazi per i buyer, vetrine refrigerate, magazzino per le bottiglie e una grafica che faccia riconoscere la cantina da lontano. Progettiamo tutto questo con i nostri partner e coordiniamo consegne e montaggio."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Organizzate stand per cantine a Vinitaly?",
+     "Sì. Per le cantine coordiniamo progetto, banchi degustazione, arredi, grafica, luci, logistica delle bottiglie, hostess e sommelier, dal render allo smontaggio."
+    ],
+    [
+     "Fate sopralluoghi a Veronafiere?",
+     "Sì. Verona è vicina alla nostra sede, quindi possiamo fare sopralluoghi in quartiere e seguire il montaggio di persona."
+    ],
+    [
+     "Potete riutilizzare lo stand dell'anno scorso?",
+     "Sì. Verifichiamo cosa si può recuperare, lo adattiamo al nuovo spazio e organizziamo lo stoccaggio tra un'edizione e l'altra."
+    ]
+   ]
+  },
+  {
+   "id": "bologna",
+   "slug": "allestimento-stand-bolognafiere",
+   "name": "BolognaFiere",
+   "card": "Stand chiavi in mano a BolognaFiere per Cosmoprof, Cersaie, EIMA e altre fiere.",
+   "title": "Allestimento stand BolognaFiere chiavi in mano | Jecta Media",
+   "description": "Esponi a BolognaFiere, a Cosmoprof, Cersaie o EIMA? Render 3D, allestitori, fornitori, pratiche, montaggio e smontaggio coordinati da un solo referente.",
+   "h1": "Stand a BolognaFiere, chiavi in mano.",
+   "intro": "Per le fiere di Bologna ti seguiamo dal primo render 3D allo smontaggio finale: scegliamo allestitori e fornitori, gestiamo le pratiche con l'ente fiera e coordiniamo montaggio e assistenza. Tu pensi ai tuoi clienti.",
+   "partners": [
+    "Progettisti 3D",
+    "Allestitori",
+    "Stampa e LED",
+    "Luci",
+    "Arredi",
+    "Logistica"
+   ],
+   "includes_title": "Cosa organizziamo a Bologna",
+   "includes": [
+    "Render 3D e progetto secondo il regolamento di BolognaFiere",
+    "Selezione di allestitori e fornitori con preventivi a confronto",
+    "Esposizione di prodotti pesanti o macchinari: pedane, portate e trasporti",
+    "Grafica, LED wall, luci, arredi e hostess",
+    "Regia di montaggio, assistenza in fiera e smontaggio"
+   ],
+   "sections": [
+    {
+     "h2": "Le fiere che seguiamo a Bologna",
+     "p": [
+      "Organizziamo stand per le manifestazioni di BolognaFiere, per esempio Cosmoprof Worldwide Bologna, Cersaie, EIMA International e Marca, oltre a congressi ed eventi aziendali in città."
+     ]
+    },
+    {
+     "h2": "Stand per prodotti e macchinari",
+     "p": [
+      "Ceramiche, macchine agricole, prodotti cosmetici: ogni settore ha esigenze diverse di esposizione, peso, illuminazione e campionatura. Scegliamo partner con esperienza in quel tipo di stand e coordiniamo i trasporti dei prodotti fino al padiglione."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Gestite il trasporto dei prodotti da esporre?",
+     "Sì. Coordiniamo spedizionieri e movimentazione in fiera, così i prodotti arrivano sullo stand nei tempi del montaggio e ripartono dopo lo smontaggio."
+    ],
+    [
+     "Organizzate stand per Cosmoprof?",
+     "Sì. Per Cosmoprof coordiniamo progetto, espositori per prodotti, luci, grafica, arredi e hostess, dal render allo smontaggio."
+    ],
+    [
+     "Lavorate con aziende emiliane?",
+     "Sì, seguiamo aziende di tutta Italia: il referente resta sempre uno, ovunque si trovino la tua sede e la fiera."
+    ]
+   ]
+  },
+  {
+   "id": "rimini",
+   "slug": "allestimento-stand-fiera-rimini",
+   "name": "Fiera di Rimini",
+   "card": "Stand chiavi in mano alla Fiera di Rimini: Sigep, Ecomondo, TTG e altre manifestazioni.",
+   "title": "Allestimento stand Fiera di Rimini chiavi in mano | Jecta Media",
+   "description": "Stand chiavi in mano alla Fiera di Rimini per Sigep, Ecomondo, TTG e altre fiere: render 3D, allestitori, pratiche, montaggio e smontaggio con un solo referente.",
+   "h1": "Stand alla Fiera di Rimini, chiavi in mano.",
+   "intro": "Alla Fiera di Rimini ti seguiamo dal render 3D allo smontaggio: troviamo allestitori e fornitori adatti al tuo settore, gestiamo pratiche e allacci e coordiniamo il montaggio. Tu hai un solo referente.",
+   "partners": [
+    "Progettisti 3D",
+    "Allestitori",
+    "Attrezzature",
+    "Stampa e LED",
+    "Luci",
+    "Arredi"
+   ],
+   "includes_title": "Cosa organizziamo a Rimini",
+   "includes": [
+    "Render 3D e progetto secondo il regolamento della fiera",
+    "Allestitori e fornitori scelti per il tuo settore",
+    "Stand con dimostrazioni dal vivo: allacci elettrici, acqua e scarichi",
+    "Grafica, LED wall, luci, arredi e hostess",
+    "Regia di montaggio, assistenza in fiera e smontaggio"
+   ],
+   "sections": [
+    {
+     "h2": "Le fiere che seguiamo a Rimini",
+     "p": [
+      "Organizziamo stand per le manifestazioni della Fiera di Rimini, per esempio Sigep, Ecomondo, KEY – The Energy Transition Expo, TTG Travel Experience e RiminiWellness."
+     ]
+    },
+    {
+     "h2": "Stand con dimostrazioni dal vivo",
+     "p": [
+      "A fiere come Sigep molti stand ospitano laboratori e degustazioni: servono potenze elettriche, acqua, scarichi e attrezzature professionali. Pianifichiamo gli allacci con l'ente fiera e coordiniamo i fornitori perché tutto funzioni dal primo giorno."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Organizzate stand per Sigep?",
+     "Sì. Per Sigep coordiniamo progetto, laboratori dimostrativi, allacci, attrezzature, grafica e arredi, dal render allo smontaggio."
+    ],
+    [
+     "Gestite allacci di acqua ed elettricità?",
+     "Sì. Calcoliamo con i fornitori le potenze necessarie, ordiniamo gli allacci all'ente fiera e verifichiamo che siano pronti per il collaudo."
+    ],
+    [
+     "Seguite anche eventi in Riviera?",
+     "Sì: eventi aziendali, convention e incontri con i clienti a Rimini e dintorni, con location e fornitori scelti da noi."
+    ]
+   ]
+  },
+  {
+   "id": "nordest",
+   "slug": "agenzia-stand-fieristici-veneto",
+   "name": "Treviso, Veneto e Nordest",
+   "card": "Agenzia stand ed eventi con sede a Treviso: Vicenza, Padova, Pordenone, Longarone e tutto il Nordest.",
+   "title": "Agenzia stand fieristici a Treviso e in Veneto, chiavi in mano | Jecta Media",
+   "description": "Agenzia per stand ed eventi con sede in provincia di Treviso: dal render 3D allo smontaggio per le fiere di Vicenza, Padova, Pordenone, Verona e del Nordest.",
+   "h1": "Agenzia stand ed eventi in Veneto: siamo di casa.",
+   "intro": "Jecta Media ha sede in provincia di Treviso. Per le aziende del Veneto e del Friuli Venezia Giulia siamo il referente vicino che segue stand ed eventi dal primo render allo smontaggio, con allestitori e fornitori del territorio scelti per ogni progetto.",
+   "partners": [
+    "Progettisti 3D",
+    "Allestitori",
+    "Falegnamerie",
+    "Stampa e LED",
+    "Luci",
+    "Arredi"
+   ],
+   "includes_title": "Cosa organizziamo nel Nordest",
+   "includes": [
+    "Incontri e sopralluoghi in azienda e in fiera",
+    "Render 3D e progetto con designer partner",
+    "Allestitori e falegnamerie del territorio scelti per il tuo stand",
+    "Pratiche, allacci, pass, trasporti e magazzino",
+    "Montaggio, assistenza in fiera e smontaggio"
+   ],
+   "sections": [
+    {
+     "h2": "Le fiere del Nordest che seguiamo",
+     "p": [
+      "Organizziamo stand a Vicenza (per esempio Vicenzaoro), Verona, Padova, Pordenone (per esempio SICAM), Longarone (per esempio la Mostra Internazionale del Gelato) e nelle altre fiere del Veneto e del Friuli Venezia Giulia."
+     ]
+    },
+    {
+     "h2": "Un'agenzia vicina, per fiere ovunque",
+     "p": [
+      "Molte aziende del Nordest espongono a Milano, Bologna, Rimini o all'estero. Partiamo da un incontro in azienda e restiamo il tuo unico referente qualunque sia la fiera, in Italia o in Europa."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Dove si trova Jecta Media?",
+     "Abbiamo sede in provincia di Treviso e lavoriamo in tutta Italia e in Europa. Per le aziende del Veneto e del Friuli possiamo incontrarci di persona in azienda."
+    ],
+    [
+     "Seguite aziende venete che espongono all'estero?",
+     "Sì. Coordiniamo partner locali nel paese della fiera e gestiamo i rapporti con l'ente fiera, così tu parli solo con noi, in italiano."
+    ],
+    [
+     "Organizzate anche eventi aziendali in Veneto?",
+     "Sì: convention, cene di gala, inaugurazioni e lanci di prodotto, con location e fornitori del territorio scelti da noi."
+    ]
+   ]
+  }
+ ]
+}

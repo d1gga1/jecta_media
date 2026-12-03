@@ -1,0 +1,124 @@
+{% include 'head.j2' %}
+<style>{{ css | safe }}
+.prose p{color:var(--mute);font-size:17px;margin-top:16px;max-width:62ch}
+.fairs{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.fairs li{padding:20px 22px;border-radius:16px;border:1px solid var(--line);background:var(--bg2);display:grid;gap:10px}
+.fairs b{font-size:17px}
+.fairs .chips{margin:0}
+.fairs .chips li{padding:5px 11px;font-size:13px;background:var(--bg)}
+.note{color:var(--mute);font-size:14px;margin-top:18px;max-width:70ch}
+.tips{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.tips li{padding:22px 24px;border-radius:16px;border:1px solid var(--line);background:var(--bg2);color:var(--mute);font-size:16px}
+.grp{margin-top:56px}
+.grp h3{font-size:22px}
+</style>
+</head>
+<body class="svcpage">
+{% include 'nav.j2' %}
+<main>
+<section class="shero">
+  <div class="sgrid-bg" aria-hidden="true"></div>
+  <div class="wrap shead">
+    <div class="scopy">
+      <nav class="crumbs" aria-label="Breadcrumb">{% for c in crumbs %}{% if not loop.last %}<a href="{{ c[1] }}">{{ c[0] }}</a><span aria-hidden="true">/</span>{% else %}<span aria-current="page">{{ c[0] }}</span>{% endif %}{% endfor %}</nav>
+      <h1 class="rv">{{ p.h1 }}</h1>
+      <p class="lead rv">{{ p.intro }}</p>
+      <div class="cta rv"><a class="btn pri" href="{{ home_url }}#contatti">{{ t.nav.quote }}</a><a class="btn" href="mailto:{{ cfg.email }}?subject={{ (p.name ~ ' · ' ~ t.contact.subject) | urlencode }}">{{ t.svc.write }}</a></div>
+    </div>
+    <div class="viz rv" aria-hidden="true">
+      <div class="vnode"><small>{{ t.svc.you }}</small><b>{{ p.name }}</b></div>
+      <div class="vpipe"><i></i><i></i></div>
+      <div class="vhub"><span class="vj">J</span><b>Jecta Media</b><small>{{ t.three.hub }}</small></div>
+      <ul class="vfan">{% for x in p.partners %}<li style="--d:{{ loop.index0 }}"><i></i><span>{{ x }}</span></li>{% endfor %}</ul>
+    </div>
+  </div>
+</section>
+
+{% if p.fairs %}
+<section class="band">
+  <div class="wrap">
+    <h2 class="rv">{{ p.fairs_h2 }}</h2>
+    <ul class="fairs">{% for f in p.fairs %}<li class="rv"><b>{{ f.name }}</b><ul class="chips" aria-label="{{ p.sectors_label }}">{% for s in f.sectors %}<li>{{ s }}</li>{% endfor %}</ul></li>{% endfor %}</ul>
+    <p class="note">{{ p.fairs_note }}</p>
+  </div>
+</section>
+{% endif %}
+
+{% if p.incl %}
+<section class="band{% if p.fairs %} roles{% endif %}">
+  <div class="wrap two">
+    <div><h2 class="rv">{{ p.incl_h2 }}</h2></div>
+    <ul class="incl">{% for x in p.incl %}<li class="rv" style="--d:{{ loop.index0 }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6"/></svg><span>{{ x }}</span></li>{% endfor %}</ul>
+  </div>
+</section>
+{% endif %}
+
+{% if p.tips %}
+<section class="band">
+  <div class="wrap two">
+    <div><h2 class="rv">{{ p.tips_h2 }}</h2></div>
+    <ul class="tips">{% for x in p.tips %}<li class="rv">{{ x }}</li>{% endfor %}</ul>
+  </div>
+</section>
+{% endif %}
+
+{% if p.steps %}
+<section class="band">
+  <div class="wrap">
+    <h2 class="rv">{{ t.svc.process }}</h2>
+    <ol class="proc">{% for st in t.svc.steps %}<li class="rv" style="--d:{{ loop.index0 }}"><i aria-hidden="true"></i><b>{{ st[0] }}</b><span>{{ st[1] }}</span></li>{% endfor %}</ol>
+  </div>
+</section>
+{% endif %}
+
+{% for g in p.groups_top or [] %}
+<section class="band">
+  <div class="wrap">
+    <h2 class="rv">{{ g.h2 }}</h2>
+    {% for sub in g.subs %}<div class="grp"><h3 class="rv">{{ sub.h3 }}</h3>
+    <div class="others">{% for o in sub.links %}<a class="rv" href="{{ o.url }}"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">{{ o.icon | safe }}</svg><b>{{ o.name }}</b><span>{{ o.card }}</span></a>{% endfor %}</div></div>{% endfor %}
+  </div>
+</section>
+{% endfor %}
+
+{% if p.faqs %}
+<section class="band" id="faq">
+  <div class="wrap faq">
+    <div><h2 class="rv">{{ t.svc.faq }}</h2></div>
+    <div>{% for f in p.faqs %}<details{% if loop.first %} open{% endif %}><summary>{{ f[0] }}<i aria-hidden="true"></i></summary><p>{{ f[1] }}</p></details>{% endfor %}</div>
+  </div>
+</section>
+{% endif %}
+
+<section class="band contact">
+  <div class="wrap cgrid">
+    <div><h2 class="rv">{{ t.svc.cta_title }}</h2><p class="lead rv" style="margin-top:20px">{{ t.svc.cta_text }}</p></div>
+    <div class="cbox rv">
+      <a class="btn pri inv" href="{{ home_url }}#contatti">{{ t.nav.quote }}</a>
+      <div class="cinfo"><a href="mailto:{{ cfg.email }}">{{ cfg.email }}</a><a href="tel:{{ cfg.phone_e164 }}" dir="ltr">{{ cfg.phone }}</a><small>{{ t.contact.area }}</small></div>
+    </div>
+  </div>
+</section>
+
+{% if p.groups %}
+<section class="band">
+  <div class="wrap">
+    {% for g in p.groups %}<h2 class="rv"{% if not loop.first %} style="margin-top:72px"{% endif %}>{{ g.h2 }}</h2>
+    <div class="others">{% for o in g.links %}<a class="rv" href="{{ o.url }}"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">{{ o.icon | safe }}</svg><b>{{ o.name }}</b><span>{{ o.card }}</span></a>{% endfor %}</div>{% endfor %}
+  </div>
+</section>
+{% endif %}
+</main>
+{% include 'footer.j2' %}
+<script>
+{
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.documentElement.classList.add('js');
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const nav=document.getElementById('nav');let ly=0;
+addEventListener('scroll',()=>{const y=scrollY;nav.classList.toggle('solid',y>30);nav.classList.toggle('hide',y>ly&&y>300);ly=y},{passive:true});
+document.addEventListener('click',e=>{document.querySelectorAll('details.lang[open]').forEach(d=>{if(!d.contains(e.target))d.open=false})});
+}
+</script>
+</body>
+</html>

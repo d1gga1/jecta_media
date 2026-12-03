@@ -108,10 +108,27 @@
   </div>
 </section>
 
-<section class="band" id="faq">
+{% if local_pages %}<section class="band" id="fiere">
+  <div class="wrap">
+    <h2 data-r>{{ local.section_title }}</h2>
+    <p class="lead" data-r style="margin-top:18px;max-width:60ch">{{ local.section_lead }}</p>
+    <div class="others">{% for o in local_pages %}<a data-r href="{{ o.url }}"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">{{ cfg.icons.fairs | safe }}</svg><b>{{ o.name }}</b><span>{{ o.card }}</span></a>{% endfor %}</div>
+  </div>
+</section>
+
+{% endif %}{% if fh %}<section class="band" id="europa">
+  <div class="wrap">
+    <h2 data-r>{{ fh.h2 }}</h2>
+    <p class="lead" data-r style="margin-top:18px;max-width:60ch">{{ fh.lead }}</p>
+    <div class="others">{% for o in fh.links %}<a data-r href="{{ o.url }}"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">{{ fh.icon | safe }}</svg><b>{{ o.name }}</b><span>{{ o.card }}</span></a>{% endfor %}</div>
+    <div class="cta" data-r style="margin-top:32px"><a class="btn pri" href="{{ fh.hub }}">{{ fh.more_fairs }}</a><a class="btn" href="{{ fh.ev_hub }}">{{ fh.more_events }}</a></div>
+  </div>
+</section>
+
+{% endif %}<section class="band" id="faq">
   <div class="wrap faq">
     <div><h2 data-r>{{ t.faq.title }}</h2><p class="lead" data-r style="margin-top:18px">{{ t.faq.lead }}</p></div>
-    <div id="faqs">{% for f in t.faq['items'] %}
+    <div id="faqs">{% for f in faq_items %}
       <details data-r{% if loop.first %} open{% endif %}><summary>{{ f[0] }}<i aria-hidden="true"></i></summary><p>{{ f[1] }}</p></details>{% endfor %}
     </div>
   </div>

@@ -3,7 +3,7 @@
 Sito di Jecta Media, agenzia che organizza fiere, stand, eventi aziendali e mostre scegliendo e coordinando i partner giusti.
 
 - **37 lingue**: italiano (lingua principale, alla radice) più tutte le lingue europee, cinese, hindi e urdu.
-- **7 pagine per lingua** (home più 6 servizi), per un totale di **259 pagine**, tutte indicizzabili.
+- **3.480 pagine** in tutto, tutte indicizzabili: in ogni lingua la home, 6 servizi, 73 quartieri fieristici europei, 12 tipi di evento e le due pagine indice ("Fiere in Europa" e "Tipi di evento"), più 6 pagine "chiavi in mano" solo in italiano.
 - Sito statico pubblicato con GitHub Pages: non serve alcun server.
 
 ## Struttura degli indirizzi
@@ -24,7 +24,7 @@ Codici lingua: it, en, de, fr, es, pt, nl, pl, ro, el, cs, sk, hu, sv, da, fi, e
 
 - Ogni pagina ha titolo, descrizione, `canonical` e tag `hreflang` verso tutte le 37 versioni linguistiche, più `x-default`.
 - Dati strutturati JSON-LD: Organization / ProfessionalService (sede Treviso, zona servita Italia ed Europa, contatti), Service, OfferCatalog, BreadcrumbList e FAQPage.
-- `sitemap.xml` con le 259 pagine e le relative alternative linguistiche.
+- `sitemap.xml` è un indice che rimanda a due file: `sitemap-pages.xml` (home, servizi e pagine italiane, 261 indirizzi) e `sitemap-fairs.xml` (fiere ed eventi, 3.219 indirizzi), con tutte le alternative linguistiche.
 - `robots.txt` che autorizza esplicitamente Googlebot, Bingbot, GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot e altri.
 - `llms.txt`: una scheda in testo semplice che spiega agli assistenti AI chi è Jecta Media e cosa offre.
 - Tutti i testi sono già nell'HTML (nessun testo caricato via JavaScript), quindi i crawler li leggono subito.
@@ -44,6 +44,30 @@ Codici lingua: it, en, de, fr, es, pt, nl, pl, ro, el, cs, sk, hu, sv, da, fi, e
 4. **Google Business Profile**: crea la scheda "Jecta Media" come attività che serve i clienti a domicilio, senza indirizzo pubblico. Indica come zona servita la provincia di Treviso, il Veneto e l'Italia, e inserisci il link al sito.
 5. Quando aprirai profili social (LinkedIn, Instagram…), aggiungi i loro link in `src/config.json` alla voce `same_as` e rigenera il sito: rafforzano l'identità dell'azienda per Google e per gli assistenti AI.
 
+## Pagine "chiavi in mano" e fiere (solo italiano)
+
+Testi in `src/local/it.json`, template `src/templates/landing.j2`. Generano:
+`/stand-chiavi-in-mano/`, `/allestimento-stand-fiera-milano/`, `/allestimento-stand-veronafiere/`,
+`/allestimento-stand-bolognafiere/`, `/allestimento-stand-fiera-rimini/`, `/agenzia-stand-fieristici-veneto/`.
+Per aggiungere una fiera o città basta aggiungere un blocco in `pages` e rigenerare.
+
+## Fiere in Europa ed eventi (37 lingue)
+
+| Pagina | Italiano | Altre lingue (es. inglese) |
+|---|---|---|
+| Indice fiere | `/fiere/` | `/en/trade-fairs/` |
+| Quartiere fieristico | `/fiere/messe-frankfurt/` | `/en/trade-fairs/messe-frankfurt/` |
+| Indice eventi | `/eventi/` | `/en/events/` |
+| Tipo di evento | `/eventi/cene-di-gala/` | `/en/events/gala-dinners/` |
+
+In italiano Fiera Milano, Veronafiere, BolognaFiere e Fiera di Rimini usano le pagine `/allestimento-stand-…/`, collegate con hreflang alle versioni estere.
+
+Il generatore è `src/fairs_gen.py`. I dati sono in `src/fairs/`:
+
+- `venues.json`: 73 quartieri in 28 paesi, con le loro fiere e i settori. **Per aggiungere una fiera** basta aggiungerla alla lista `fairs` del quartiere, nella forma `["Nome fiera", "settore1 settore2"]`; per un nuovo quartiere si aggiunge un blocco con `slug`, `venue`, `city` e `cc` (codice paese).
+- `cities.json` e `countries.json`: nomi di città e paesi in tutte le 37 lingue (una città nuova va aggiunta qui in ogni lingua).
+- `i18n/xx.json`: i testi delle pagine fiere ed eventi per ogni lingua (`it.json` è il riferimento). Una lingua senza file viene saltata.
+
 ## Modificare testi o rigenerare il sito
 
 Il generatore è nella cartella `src/`. `robots.txt` la esclude dai motori di ricerca.
@@ -57,7 +81,7 @@ Per rigenerare, dalla cartella del repository:
 ```bash
 pip3 install jinja2
 python3 src/check.py        # controlla che tutte le traduzioni siano complete
-python3 src/build.py .      # rigenera le 259 pagine, la sitemap, robots.txt e llms.txt
+python3 src/build.py .      # rigenera le 3.480 pagine, le sitemap, robots.txt e llms.txt
 ```
 
 ## Pubblicazione

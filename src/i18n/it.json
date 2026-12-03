@@ -7,10 +7,10 @@
   "name": "Italiano",
   "short": "IT",
   "dec": ",",
-  "title": "Jecta Media · Agenzia per fiere, stand ed eventi: troviamo i partner giusti",
-  "description": "Jecta Media è un'agenzia che organizza fiere, stand, eventi aziendali e mostre: sceglie i partner giusti (progettisti, allestitori, service) e li coordina per te. Un solo referente.",
-  "og_title": "Jecta Media · Troviamo i partner giusti per dare vita alle tue idee",
-  "og_description": "Agenzia di organizzazione di fiere, stand ed eventi. Non siamo allestitori: scegliamo e coordiniamo i professionisti migliori per il tuo progetto."
+  "title": "Agenzia stand fieristici ed eventi chiavi in mano | Jecta Media",
+  "description": "Dal primo render 3D allo smontaggio: troviamo e coordiniamo progettisti, allestitori e fornitori per il tuo stand o evento. Un solo referente, tu non pensi a niente.",
+  "og_title": "Jecta Media · Stand ed eventi chiavi in mano, dal render allo smontaggio",
+  "og_description": "Agenzia che segue stand fieristici ed eventi dal primo render allo smontaggio: troviamo e coordiniamo allestitori e fornitori al posto tuo. Un solo referente."
  },
  "nav": {
   "about": "Chi siamo",
@@ -26,8 +26,8 @@
   "language": "Lingua"
  },
  "hero": {
-  "title": "Troviamo i partner giusti per dare vita alle tue idee.",
-  "lead": "Non siamo allestitori. Siamo l'agenzia che ascolta il tuo progetto, sceglie i professionisti migliori per realizzarlo e li coordina dal primo schizzo al giorno dell'evento. Tu parli solo con noi.",
+  "title": "Stand ed eventi chiavi in mano, dal primo render allo smontaggio.",
+  "lead": "Non siamo allestitori: siamo l'agenzia che trova i progettisti, gli allestitori e i fornitori giusti per te e li coordina dal primo render 3D allo smontaggio finale. Tu parli solo con noi e non devi occuparti di niente.",
   "cta1": "Raccontaci il tuo progetto",
   "cta2": "Come lavoriamo",
   "hint": "Scorri per scomporre lo stand",
@@ -269,7 +269,7 @@
   "area": "Sede in provincia di Treviso · Operiamo in tutta Italia e in Europa"
  },
  "footer": {
-  "tagline": "Agenzia di organizzazione eventi e fiere",
+  "tagline": "Agenzia per stand fieristici ed eventi chiavi in mano",
   "languages": "Lingue"
  },
  "three": {
@@ -392,9 +392,9 @@
     "Modulare",
     "Preallestito"
    ],
-   "title": "Stand fieristici su misura: progetto e allestimento coordinati | Jecta Media",
-   "description": "Agenzia per stand fieristici: troviamo progettista e allestitore giusti, coordiniamo produzione, montaggio e pratiche con la fiera. Un solo referente.",
-   "h1": "Stand fieristici: troviamo chi li progetta e li costruisce. Coordiniamo tutto noi.",
+   "title": "Stand fieristici chiavi in mano: progetto e montaggio | Jecta Media",
+   "description": "Agenzia per stand fieristici chiavi in mano: render 3D, scelta di progettista e allestitore, pratiche con la fiera, montaggio e smontaggio. Un solo referente.",
+   "h1": "Stand fieristici chiavi in mano: troviamo chi li progetta e li costruisce, coordiniamo tutto noi.",
    "intro": "Ti serve uno stand su misura, modulare o preallestito? Jecta Media non costruisce stand: seleziona progettisti e allestitori qualificati per il tuo progetto, confronta i preventivi e coordina ogni fase fino all'apertura della fiera.",
    "includes": [
     "Analisi dello spazio e scelta del tipo di stand: in linea, angolo, penisola o isola",
@@ -469,7 +469,7 @@
     "Gala"
    ],
    "title": "Organizzazione eventi aziendali: convention, lanci, cene di gala | Jecta Media",
-   "description": "Agenzia per eventi aziendali: troviamo location, service audio e video, regia, catering e allestimenti e li coordiniamo per convention, lanci e cene di gala.",
+   "description": "Agenzia per eventi aziendali chiavi in mano: troviamo location, service audio e video, regia, catering e allestimenti e li coordiniamo per convention, lanci e gala.",
    "h1": "Eventi aziendali: li organizziamo noi, li realizzano i migliori.",
    "intro": "Convention, lanci di prodotto, cene di gala, meeting e team building: troviamo la location e i fornitori giusti e li dirigiamo come un'unica squadra, dal primo sopralluogo all'ultimo ospite.",
    "includes": [
