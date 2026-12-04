@@ -4,6 +4,6 @@
   {% if fx %}<nav aria-label="{{ fx[0].name }}">{% for o in fx %}<a href="{{ o.url }}">{{ o.name }}</a>{% endfor %}</nav>{% endif %}
   {% if local_pages %}<nav aria-label="{{ local.pages_label }}">{% for o in local_pages %}<a href="{{ o.url }}">{{ o.name }}</a>{% endfor %}</nav>{% endif %}
   <address class="fadr"><a href="mailto:{{ cfg.email }}">{{ cfg.email }}</a> · <a href="tel:{{ cfg.phone_e164 }}" dir="ltr">{{ cfg.phone }}</a><br>{{ t.contact.area }}</address>
-  <span>© 2026 Jecta Media · {{ t.footer.tagline }}</span>
+  <span>© 2026 {{ cfg.legal_name or "Jecta Media" }}{% if cfg.vat_id %} · P.IVA {{ cfg.vat_id | replace("IT","") }}{% endif %} · {{ t.footer.tagline }}</span>
   <nav class="langs" aria-label="{{ t.footer.languages }}">{% for l in langs %}<a href="{{ l.url }}" hreflang="{{ l.hreflang }}" lang="{{ l.hreflang }}"{% if l.code == L %} aria-current="page"{% endif %}>{{ l.name }}</a>{% endfor %}</nav>
 </div></footer>

@@ -39,10 +39,12 @@ Codici lingua: it, en, de, fr, es, pt, nl, pl, ro, el, cs, sk, hu, sv, da, fi, e
 2. **Bing Webmaster Tools** (bing.com/webmasters):
    1. accedi e scegli **Importa da Google Search Console**: importa sito e sitemap in un clic;
    2. Bing alimenta anche la ricerca di ChatGPT, quindi questo passaggio è importante.
-3. **IndexNow**: per avvisare subito Bing quando aggiorni il sito, apri nel browser
-   `https://www.bing.com/indexnow?url=https://jectamedia.com/&key=1235d43efd0b4a489003b08c412c1cdd`
+3. **IndexNow** (Bing, e quindi ChatGPT Search e Copilot): dopo ogni pubblicazione lancia
+   `python3 src/indexnow.py` (invia solo le pagine cambiate) oppure, la prima volta, `python3 src/indexnow.py --all`.
 4. **Google Business Profile**: crea la scheda "Jecta Media" come attività che serve i clienti a domicilio, senza indirizzo pubblico. Indica come zona servita la provincia di Treviso, il Veneto e l'Italia, e inserisci il link al sito.
-5. Quando aprirai profili social (LinkedIn, Instagram…), aggiungi i loro link in `src/config.json` alla voce `same_as` e rigenera il sito: rafforzano l'identità dell'azienda per Google e per gli assistenti AI.
+5. **Dati aziendali**: in `src/config.json` puoi aggiungere `"vat_id": "IT01234567890"`, `"legal_name"`, `"founder"` e `"founding_date"`.
+   La partita IVA comparirà nel footer (obbligatoria per legge sui siti di aziende italiane) e tutti i dati nei dati strutturati.
+6. Quando aprirai profili social (LinkedIn, Instagram…), aggiungi i loro link in `src/config.json` alla voce `same_as` e rigenera il sito: rafforzano l'identità dell'azienda per Google e per gli assistenti AI.
 
 ## Pagine "chiavi in mano" e fiere (solo italiano)
 
@@ -82,7 +84,14 @@ Per rigenerare, dalla cartella del repository:
 pip3 install jinja2
 python3 src/check.py        # controlla che tutte le traduzioni siano complete
 python3 src/build.py .      # rigenera le 3.480 pagine, le sitemap, robots.txt e llms.txt
+# pubblica su GitHub, poi:
+python3 src/indexnow.py     # segnala a Bing le pagine cambiate
 ```
+
+Accorgimenti SEO automatici del generatore:
+
+- `<title>` oltre ~65 caratteri perde il suffisso " | Jecta Media" e la meta description viene tenuta entro ~158 caratteri (80 in cinese), tagliata a fine frase, così Google e Bing non la troncano.
+- `src/lastmod.json` ricorda l'impronta di ogni pagina: la data `lastmod` nelle sitemap cambia solo se la pagina cambia davvero (Bing e Google ignorano le sitemap con date sempre nuove). `src/indexnow_changed.txt` elenca le pagine cambiate nell'ultima rigenerazione.
 
 ## Pubblicazione
 

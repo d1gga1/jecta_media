@@ -43,6 +43,36 @@ env = Environment(loader=FileSystemLoader(os.path.join(ROOT, 'templates')), auto
 CSS = open(os.path.join(ROOT, 'templates', 'base.css'), encoding='utf-8').read() + open(os.path.join(ROOT, 'templates', 'extra.css'), encoding='utf-8').read()
 JS = open(os.path.join(ROOT, 'templates', 'home.js'), encoding='utf-8').read()
 
+WIDE = ('zh',)  # lingue con caratteri larghi: Google ne mostra circa la metà
+
+
+def seo_title(text, lang=''):
+    """Titolo per <title>: se supera ~65 caratteri toglie ' | Jecta Media' (Google mostra già il nome del sito)."""
+    lim = 34 if lang in WIDE else 65
+    suf = ' | ' + cfg['name']
+    if len(text) > lim and text.endswith(suf):
+        return text[:-len(suf)]
+    return text
+
+
+def seo_desc(text, lang=''):
+    """Meta description entro ~158 caratteri (80 per il cinese), tagliata a fine frase o a fine parola."""
+    lim = 80 if lang in WIDE else 158
+    if len(text) <= lim:
+        return text
+    cut = text[:lim]
+    ends = [m.end() for m in re.finditer(r'[.!?。！？](\s|$)', cut)]
+    if ends and ends[-1] >= lim * 0.55:
+        return cut[:ends[-1]].strip()
+    if lang in WIDE:
+        return cut[:lim - 1].rstrip('，、,;: ') + '…'
+    cut = cut[:cut.rfind(' ')] if ' ' in cut else cut
+    return cut.rstrip(',;:–—- ') + '…'
+
+
+env.filters['seo_title'] = seo_title
+env.filters['seo_desc'] = seo_desc
+
 FONT_BASE = 'https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Inter:wght@400;500;600'
 SCRIPT_FONTS = {
     'zh': ('Noto+Sans+SC:wght@400;500;700', "'Noto Sans SC'"),
@@ -105,7 +135,7 @@ def esc(s):
 def org(t):
     o = {
         '@type': ['Organization', 'ProfessionalService'], '@id': BASE + '/#org', 'name': cfg['name'], 'url': BASE + '/',
-        'logo': BASE + '/favicon.svg', 'image': BASE + '/og-image.jpg', 'email': cfg['email'], 'telephone': cfg['phone_e164'],
+        'logo': {'@type': 'ImageObject', '@id': BASE + '/#logo', 'url': BASE + '/apple-touch-icon.png', 'width': 180, 'height': 180}, 'image': BASE + '/og-image.jpg', 'email': cfg['email'], 'telephone': cfg['phone_e164'],
         'description': t['meta']['description'],
         'address': {'@type': 'PostalAddress', 'addressLocality': cfg['locality'], 'addressRegion': cfg['region'], 'addressCountry': cfg['country']},
         'areaServed': [{'@type': 'Country', 'name': 'Italy'}, {'@type': 'Place', 'name': 'Europe'}],
@@ -123,6 +153,11 @@ def org(t):
         {'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': s['name'], 'url': BASE + svc_path(code_of(t), s['id'])}} for s in t['services']]}
     if cfg.get('same_as'):
         o['sameAs'] = cfg['same_as']
+    for k, ld in (('vat_id', 'vatID'), ('legal_name', 'legalName'), ('founding_date', 'foundingDate')):
+        if cfg.get(k):
+            o[ld] = cfg[k]
+    if cfg.get('founder'):
+        o['founder'] = {'@type': 'Person', 'name': cfg['founder']}
     return o
 
 
@@ -145,7 +180,30 @@ def lang_links(key):
     return [{'code': c, 'hreflang': T[c]['meta']['hreflang'], 'name': T[c]['meta']['name'], 'url': page_path(c, key)} for c in LANGS]
 
 
+LM_FILE = os.path.join(ROOT, 'lastmod.json')
+LM_OLD = json.load(open(LM_FILE, encoding='utf-8')) if os.path.exists(LM_FILE) else {}
+LM = {}
+CHANGED = []
+
+
+def track(url, content):
+    import hashlib
+    h = hashlib.sha1(content.encode('utf-8')).hexdigest()[:16]
+    old = LM_OLD.get(url)
+    if old and old[0] == h:
+        LM[url] = old
+    else:
+        LM[url] = [h, TODAY]
+        CHANGED.append(url)
+
+
+def lastmod(url):
+    return LM.get(url, [None, TODAY])[1]
+
+
 def write(path, html):
+    if path.endswith('/'):
+        track(BASE + path, html)
     fp = os.path.join(OUT, path.lstrip('/'), 'index.html') if path.endswith('/') else os.path.join(OUT, path.lstrip('/'))
     os.makedirs(os.path.dirname(fp), exist_ok=True)
     open(fp, 'w', encoding='utf-8').write(html)
@@ -253,26 +311,28 @@ sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitem
 for key in keys:
     alts = alternates(key)
     for c in LANGS:
-        sm.append(f'<url><loc>{BASE + page_path(c, key)}</loc><lastmod>{TODAY}</lastmod><changefreq>monthly</changefreq><priority>{"1.0" if key == "home" else "0.8"}</priority>')
+        sm.append(f'<url><loc>{BASE + page_path(c, key)}</loc><lastmod>{lastmod(BASE + page_path(c, key))}</lastmod><changefreq>monthly</changefreq><priority>{"1.0" if key == "home" else "0.8"}</priority>')
         sm += [f'<xhtml:link rel="alternate" hreflang="{h}" href="{u}"/>' for h, u in alts]
         sm.append('</url>')
 for code in LOCAL:
     for pg in local_pages_for(code):
         if pg['slug'] in fairs_gen.G['IT_PAGE']:
             continue  # nella sitemap delle fiere, con le alternative linguistiche
-        sm.append(f'<url><loc>{BASE + pg["url"]}</loc><lastmod>{TODAY}</lastmod><changefreq>monthly</changefreq><priority>{"0.9" if pg["id"] == "turnkey" else "0.8"}</priority></url>')
+        sm.append(f'<url><loc>{BASE + pg["url"]}</loc><lastmod>{lastmod(BASE + pg["url"])}</lastmod><changefreq>monthly</changefreq><priority>{"0.9" if pg["id"] == "turnkey" else "0.8"}</priority></url>')
 sm.append('</urlset>')
 open(os.path.join(OUT, 'sitemap-pages.xml'), 'w', encoding='utf-8').write('\n'.join(sm) + '\n')
+SM_DATES = {'sitemap-pages.xml': max(re.findall(r'<lastmod>([^<]+)</lastmod>', '\n'.join(sm)))}
 sm = sm[:2]
 for loc, alts_ in fairs_gen.sitemap_entries():
-    sm.append(f'<url><loc>{loc}</loc><lastmod>{TODAY}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>')
+    sm.append(f'<url><loc>{loc}</loc><lastmod>{lastmod(loc)}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>')
     sm += [f'<xhtml:link rel="alternate" hreflang="{h}" href="{u}"/>' for h, u in alts_]
     sm.append('</url>')
 sm.append('</urlset>')
 open(os.path.join(OUT, 'sitemap-fairs.xml'), 'w', encoding='utf-8').write('\n'.join(sm) + '\n')
+SM_DATES['sitemap-fairs.xml'] = max(re.findall(r'<lastmod>([^<]+)</lastmod>', '\n'.join(sm)))
 open(os.path.join(OUT, 'sitemap.xml'), 'w', encoding='utf-8').write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    ''.join(f'<sitemap><loc>{BASE}/{n}</loc><lastmod>{TODAY}</lastmod></sitemap>\n' for n in ('sitemap-pages.xml', 'sitemap-fairs.xml')) +
+    ''.join(f'<sitemap><loc>{BASE}/{n}</loc><lastmod>{SM_DATES[n]}</lastmod></sitemap>\n' for n in ('sitemap-pages.xml', 'sitemap-fairs.xml')) +
     '</sitemapindex>\n')
 
 # ---- robots.txt (motori di ricerca e assistenti AI ammessi)
@@ -280,8 +340,8 @@ bots = ['Googlebot', 'Bingbot', 'DuckDuckBot', 'YandexBot', 'Applebot', 'GPTBot'
         'Applebot-Extended', 'PerplexityBot', 'ClaudeBot', 'Claude-SearchBot', 'CCBot', 'Amazonbot', 'meta-externalagent']
 rb = ['# Jecta Media: tutti i motori di ricerca e gli assistenti AI sono benvenuti.', '']
 for b in bots:
-    rb += [f'User-agent: {b}', 'Allow: /', '']
-rb += ['User-agent: *', 'Allow: /', 'Disallow: /src/', '', f'Sitemap: {BASE}/sitemap.xml']
+    rb += [f'User-agent: {b}', 'Allow: /', 'Disallow: /src/', 'Disallow: /firma/', '']
+rb += ['User-agent: *', 'Allow: /', 'Disallow: /src/', 'Disallow: /firma/', '', f'Sitemap: {BASE}/sitemap.xml']
 open(os.path.join(OUT, 'robots.txt'), 'w', encoding='utf-8').write('\n'.join(rb) + '\n')
 
 # ---- llms.txt (riassunto per ChatGPT, Claude, Perplexity e simili)
@@ -331,3 +391,7 @@ open(os.path.join(OUT, 'llms.txt'), 'w', encoding='utf-8').write('\n'.join(L) + 
 
 n_f = len(fairs_gen.sitemap_entries()) - sum(1 for v in fairs_gen.G['V'] if v.get('it_page'))
 print(f'{len(LANGS)} lingue, {len(LANGS) * len(keys) + sum(len(local_pages_for(c)) for c in LOCAL) + n_f} pagine generate in {OUT} (fiere/eventi in {len(fairs_gen.G["FL"])} lingue)')
+
+json.dump(LM, open(LM_FILE, 'w', encoding='utf-8'), separators=(',', ':'), sort_keys=True)
+open(os.path.join(ROOT, 'indexnow_changed.txt'), 'w', encoding='utf-8').write('\n'.join(CHANGED) + ('\n' if CHANGED else ''))
+print(f'{len(CHANGED)} pagine nuove o modificate da segnalare: python3 src/indexnow.py')

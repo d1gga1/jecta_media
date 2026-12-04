@@ -2,54 +2,87 @@
 
 User-agent: Googlebot
 Allow: /
+Disallow: /src/
+Disallow: /firma/
 
 User-agent: Bingbot
 Allow: /
+Disallow: /src/
+Disallow: /firma/
 
 User-agent: DuckDuckBot
 Allow: /
+Disallow: /src/
+Disallow: /firma/
 
 User-agent: YandexBot
 Allow: /
+Disallow: /src/
+Disallow: /firma/
 
 User-agent: Applebot
 Allow: /
+Disallow: /src/
+Disallow: /firma/
 
 User-agent: GPTBot
 Allow: /
+Disallow: /src/
+Disallow: /firma/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /src/
+Disallow: /firma/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /src/
+Disallow: /firma/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /src/
+Disallow: /firma/
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /src/
+Disallow: /firma/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /src/
+Disallow: /firma/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /src/
+Disallow: /firma/
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /src/
+Disallow: /firma/
 
 User-agent: CCBot
 Allow: /
+Disallow: /src/
+Disallow: /firma/
 
 User-agent: Amazonbot
 Allow: /
+Disallow: /src/
+Disallow: /firma/
 
 User-agent: meta-externalagent
 Allow: /
+Disallow: /src/
+Disallow: /firma/
 
 User-agent: *
 Allow: /
 Disallow: /src/
+Disallow: /firma/
 
 Sitemap: https://jectamedia.com/sitemap.xml
